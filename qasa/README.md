@@ -47,3 +47,18 @@ Pick: **Vintrosagatan 12** – 2 min to metro (Hagsätra, green line to Gullmars
 | Harald Linds Väg 32 | Ljusterö | 12577 | 3 | 84 | https://qasa.com/se/en/home/1501808 |
 | Vallagränd 13 | Haninge | 9689 | 3 | 50 | https://qasa.com/se/en/home/1501766 |
 | Sparres väg 23 | Upplands-Bro | 9370 | 3 | 61 | https://qasa.com/se/en/home/1500871 |
+
+## Re-run 2026-11-29 (page now reports 251 homes; ~54 readable)
+Listing IDs have changed since the earlier run (the Nov-9 homes appear re-listed under new 15xxxxx IDs), so old links may be expired.
+
+| Address | Rent | Rooms / m² | Dishwasher | Balcony | Notes | Link |
+|---|---|---|---|---|---|---|
+| **Segersällsvägen 31, Järfälla (Barkarby)** | 10,733 (20% discount to 2027-05-31, full rent from 2028) | 3 / 49 | yes | yes | heating incl.; until further notice; available now; commuter train ~20 min to T-Centralen, est. ~55-65 min door to door | https://qasa.com/se/en/home/1516302 |
+| Agrarvägen 2A, Järfälla (Viksjö) | 12,512 | 3 / 65 | not mentioned | yes | heating + cold water incl.; from 2027-02-01; est. ~65-75 min | https://qasa.com/se/en/home/1514723 |
+| Tegelängsvägen 18B, Botkyrka | 12,700 (-2,500 in 2027) | 3 / 65 | yes | yes | Fittja/Hallunda area - likely the type of district to avoid | https://qasa.com/se/en/home/1516515 |
+| Hjulstavägen 98, Spånga | 12,174 | 3 / 59 | ? | ? | not opened | https://qasa.com/se/en/home/1513930 |
+| Vallagränd 13, Haninge | 9,689 | 3 / 50 | ? | ? | not opened, far | https://qasa.com/se/en/home/1514176 |
+| Storvretsvägen 107, Skogås | 12,833 | 3 / 66 | ? | ? | not opened | https://qasa.com/se/en/home/1516353 |
+
+**New pick: Segersällsvägen 31** (cheapest 3-room, dishwasher + balcony; caveat: only 49 m² so rooms are small, and rent rises when discount ends).
+Other 2-room homes seen (no office room): Sjöfrökens väg 4 (1516493/91/90/87/84), Ellen Rydéns Väg 1 (1516467), Skogängsvägen 15A (1516455), Skäcklingevägen 20 (1516417), Trollsländevägen 12 (1516415) / 5B (1516410), Bäverbäcksvägen 34 (1516413), Storvretsvägen 107 (1516349, 1516344) / 105 (1516347), Klövjestigen 10 (1516346) / 8 (1516345), Segersällsvägen 39 (1516294). Link pattern: https://qasa.com/se/en/home/<id>
