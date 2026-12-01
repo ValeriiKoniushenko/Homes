@@ -47,3 +47,22 @@ Pick: **Vintrosagatan 12** – 2 min to metro (Hagsätra, green line to Gullmars
 | Harald Linds Väg 32 | Ljusterö | 12577 | 3 | 84 | https://qasa.com/se/en/home/1501808 |
 | Vallagränd 13 | Haninge | 9689 | 3 | 50 | https://qasa.com/se/en/home/1501766 |
 | Sparres väg 23 | Upplands-Bro | 9370 | 3 | 61 | https://qasa.com/se/en/home/1500871 |
+
+---
+
+## Run 2026-12-01 (new listings; IDs changed since the previous run)
+Only ~60 of 263 listings were readable (list is newest-first, page truncates). Commute times are estimates.
+
+### Opened in detail
+| Rank | Address | Rent | Rooms / m² | Dishwasher | Balcony | Included | Available | Link |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Forvägen 35, Fittja | 11,198 | 3 / 80 | yes | yes | water, heating | 2027-03-01 | https://qasa.com/se/en/home/1518242 |
+| 2 | Oxbacksgatan 14, Södertälje | 11,618 | 3 / 70 (2 bedrooms) | no info | yes | water, heating | 2027-01-01 | https://qasa.com/se/en/home/1518294 |
+| 3 | Hagsätra Torg 4A | 11,784 | 3 / 79 | no info | yes | water, heating, TV | 2027-02-22 | https://qasa.com/se/en/home/1518887 |
+| 4 | Bjursätragatan 25C, Rågsved | 12,658 | 3 / 87 (2 bedrooms, dishwasher-ready) | prepared | yes | water, heating, TV | 2027-02-01 | https://qasa.com/se/en/home/1519113 |
+
+All: open-ended lease, pets allowed. Best pick: **Forvägen 35** (only one with dishwasher + balcony, cheapest, ~367 m to Fittja metro). Caveat: Fittja is a heavily immigrant-populated area, which may conflict with the district preference; Oxbacksgatan 14 is the alternative (but longer commute by commuter train, Södertälje).
+
+### Other listings seen (not opened; mostly 2 rooms, no office)
+Iris väg 8 Handen 11394 (2r) /1519369 · Hjortronvägen 24 Kungsängen 12285 /1518361, 12104 /1518179 · Björnövägen 2 Södertälje 8950 /1518331 · Hjärtstensvägen 7 Kungsängen 10680 /1518276 · Ekebyholmshöjden 13C Rimbo 9080 /1518266 · Riddarvägen 6 Stockholm 9895 (40m²) /1518234 · Smidesvägen 4B Vallentuna 7802 /1518194 · Ribby Allé 101b 11084 /1518186, 67b 10867 /1518157 · Lomvägen 23E Sollentuna 10135 (student) /1518171 · Heimdalsvägen 22 Nynäshamn 8796 /1518006 · Backluravägen 31C Nynäshamn 3r/80m² 11213 /1517938 (far) · Sjöfartsgatan 14 Norrtälje 3r 12603 /1517870 (far) · Edestavägen 31 Södertälje 8000 (62m²) /1517787 · Harald Linds Väg 128 Ljusterö 3r 11143 /1517725 (far) · Tegelängsvägen 18B Botkyrka 3r 12700 /1516515 · Sjöfrökens väg 4 Botkyrka /1516493 /1516491 /1516490 /1516487 /1516484 · Ellen Rydéns Väg 1 Spånga 12470 /1516467 · Skogängsvägen 15A Spånga 10918 /1516455 · Tumba /1516417 /1516415 /1516410 · Storvretsvägen 107 Skogås 3r 12833 /1516353, /1516349, 105 /1516347 · Segersällsvägen 31 Järfälla 3r/49m² 10733 /1516302 · Klövjestigen 10/8 Skogås /1516346 /1516345 · Storvretsvägen 107 /1516344 · Segersällsvägen 39/41/45 Järfälla /1516294 /1516292 /1516291 /1516290 /1516288 /1516284 · Upplands Väsby /1515626 /1515482 /1515481 · Malstensgränd 3 /1515492 · Örnäsvägen 6 Kungsängen 2r/76m² 10500 /1515467 · Skogängsvägen 48A /1515324 · Tullinge /1515112 /1515078 · Visthusgränd 4 Sigtuna /1514839 · Keramikens väg 92 Märsta /1514809 · Barkarbyvägen 114 /1514807 · Norrtälje /1514790 /1514738 · Rustningsgränd 2 /1514732 · Turfgatan 6 /1514730
+(All links: https://qasa.com/se/en/home/<id>)
