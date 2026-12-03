@@ -6,7 +6,10 @@ Criteria: rent ≤13k all-in (ideal 11–12k), ≥3 rooms (bedroom + living + sm
 
 **Coverage caveat:** the page reports 289 homes but only the first ~34 were readable (infinite scroll / rate limiting). Re-run later to cover the rest. Commute times are estimates (not verified with a route planner).
 
-## Top picks (opened in detail)
+## Status update 2026-12-03
+Re-check: all 4 top picks below are now **ARCHIVED** (no longer available). Extra details found: Vintrosagatan 12 has balcony; Harpsundsvägen 12 has balcony, dishwasher connection only; Hagsätra Torg 44 has NO balcony; Forvägen 15 has dishwasher + balcony (rent 12,001). Search page returned HTTP 429 (rate limited), so no new listings could be fetched. Other homes in the list further down not re-verified.
+
+## Top picks (opened in detail; all archived as of 2026-12-03)
 | Rank | Address | Rent | Rooms / m² | Included | Not included | Available | Est. all-in | Link |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Vintrosagatan 12, Bandhagen | 11,369 | 3 / 78 | water, heating, cable TV | electricity, internet | 2027-02-01 | ~12.2k | https://qasa.com/se/en/home/1503167 |
