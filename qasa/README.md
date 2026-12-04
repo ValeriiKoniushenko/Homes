@@ -6,6 +6,21 @@ Criteria: rent ≤13k all-in (ideal 11–12k), ≥3 rooms (bedroom + living + sm
 
 **Coverage caveat:** the page reports 289 homes but only the first ~34 were readable (infinite scroll / rate limiting). Re-run later to cover the rest. Commute times are estimates (not verified with a route planner).
 
+## Update 2026-12-04 – new listings (IDs 15xxxxx) checked
+Search now reports 282 homes; only ~59 readable (page truncated). Commute = estimates, not verified. Södertälje has commuter train direct to Årstaberg (~25-30 min, then short walk/bus) – verify.
+
+| Rank | Address | Rent | Rooms / m² | Balcony | Dishwasher | Available | Link |
+|---|---|---|---|---|---|---|---|
+| NEW 1 | Prästgårdsvägen 11, Södertälje (6th fl) | 8,886 | 3 / 77 | yes | not mentioned | now | https://qasa.com/se/en/home/1521792 |
+| NEW 2 | Smidesvägen 6B, Vallentuna (3rd fl) | 10,383 | 3 / 76 | yes | yes | 2027-03-01 | https://qasa.com/se/en/home/1520761 (commute ~65-70 min, borderline) |
+| NEW 3 | Hyggesvägen 6, Södertälje (2nd fl) | 11,813 | 3 / 79 | glazed | yes | now | https://qasa.com/se/en/home/1521722 |
+| NEW 4 | Smidesvägen 4A, Vallentuna | 9,549 | 3 / 55 | ? | ? | ? | https://qasa.com/se/en/home/1520376 (not opened) |
+
+All: pets welcome, until further notice, water+heating+cable TV included (Prästgårdsvägen/Hyggesvägen), electricity/internet extra.
+**New best pick: Prästgårdsvägen 11** (cheapest, biggest, balcony, available now) – check the area is not one you'd avoid. Runner-up with dishwasher: Hyggesvägen 6.
+
+2-room only (no office), seen not opened: Hjortronvägen 26 Kungsängen 1521807/1521804, Dansbanevägen 4 1521801/1521799, Lomvägen 23F Sollentuna 1521787, Fornhöjdsvägen 68 Södertälje 1521779, Prästgårdsvägen 5 1521776, Prästgårdsvägen 13 1521706, Skebokvarnsvägen 360 Bandhagen 1520475, Bäverdammsgränd 85 Bandhagen 1520370, Olshammarsgatan 42 Bandhagen 1520219, Husarvägen 36 1520326, Segersällsvägen 19 1520437, Segersällsvägen 25 1519448, Segersällsvägen 39/41/43/45 Järfälla, Skogängsvägen Spånga, Sjöfrökens väg Botkyrka, Mejeriets väg Märsta, Heimdalsvägen 22 Nynäshamn 1521369, Stadsängsgatan 63 Sigtuna 1521230, Helenebergsvägen 4 / Edövägen 2B Saltsjö-boo, Uttran, Handen (1519400, 1519369), Kungsängen. 3-room not opened: Bollmorabacken 10 Tyresö 12,635 (1520494), Sjöfrökens väg 11/13A, Tegelängsvägen 18B Botkyrka (12.6-12.9k).
+
 ## Top picks (opened in detail)
 | Rank | Address | Rent | Rooms / m² | Included | Not included | Available | Est. all-in | Link |
 |---|---|---|---|---|---|---|---|---|
