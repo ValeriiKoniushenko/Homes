@@ -1,5 +1,24 @@
 # Qasa search – Stockholm (checked homes)
 
+## Update 2026-12-08 (new run)
+Read ~59 of 276 listings (newest first; WebFetch only returns the first ~60). Commute times are estimates, not route-planner verified.
+
+| Rank | Address | Rent | Rooms / m² | Dishwasher | Balcony | Available | Est. commute | Link |
+|---|---|---|---|---|---|---|---|---|
+| **1** | Hyggesvägen 6, Södertälje (Ronna) | 11,813 (−2,500 for first 24 months → ~9.3k) | 3 / 79 | yes | yes (glazed) | now | ~50 min (bus + commuter train to Årstaberg) | https://qasa.com/se/en/home/1521722 |
+| 2 | Prästgårdsvägen 11, Södertälje (Geneta) | 8,886 | 3 / 77 | not listed | yes | now | ~55 min | https://qasa.com/se/en/home/1521792 |
+| 3 | Smidesvägen 6B, Vallentuna | 10,383 | 3 / 76 | yes | yes | 2027-03-01 | ~65-75 min (borderline) | https://qasa.com/se/en/home/1520761 |
+| 4 | Bollmorabacken 10, Tyresö | 12,635 | 3 / 55 | yes | yes | now | ~60 min | https://qasa.com/se/en/home/1522017 |
+
+All: pets welcome, until further notice, electricity + internet extra. Södertälje listings are "as is" and not shown with a bedroom count — check the floor plan. Pick: **Hyggesvägen 6** (dishwasher + balcony, 3 rooms, cheap with discount). Prästgårdsvägen 11 is cheapest. Note: Ronna/Geneta are mixed-demographic areas; you said to avoid "Arabic" districts — judge for yourself.
+
+Other 3-room listings seen (not opened): Klaksviksgatan 7 Kista 12,389/43 m² (https://qasa.com/se/en/home/1523737), Tegelängsvägen 18B Botkyrka 12,700/65 (…/1522432), Sjöfrökens väg 11 Botkyrka 12,619/69 (…/1522427), Sjöfrökens väg 13A 12,898/70 (…/1522428), Klövjestigen 10 Skogås 12,949/67 (…/1522424), Storvretsvägen 107 Skogås 12,833/66 (…/1522410), Dansbanevägen 2 Kungsängen 13,002/61 (…/1521813; over budget, far).
+
+Cheap 2-room options seen (no office): Cervins väg 13 Stockholm 6,923/55 (…/1524252), Olshammarsgatan 40 Bandhagen 9,932/62 (…/1523363), Skebokvarnsvägen 360 Bandhagen 8,883/58 (…/1520475), Vårholmsbackarna 110 Stockholm 9,912/42 (…/1524278), Fornhöjdsvägen 68 Södertälje 9,511/62 (…/1521779), Prästgårdsvägen 5/13 Södertälje 9,837 & 9,700/64 (…/1521776, …/1521706). Base: https://qasa.com/se/en/home/<ID>
+
+---
+## Earlier run
+
 Search: https://qasa.com/se/en/find-home?searchAreas=Stockholm_County~~se&minRoomCount=2&minSquareMeters=40&maxSquareMeters=110&maxRoomCount=5&minMonthlyCost=5000&maxMonthlyCost=13000&sharedHome=privateHome&contractTypes=firstHand&rules=pets
 
 Criteria: rent ≤13k all-in (ideal 11–12k), ≥3 rooms (bedroom + living + small office, extra room = bonus), ≤~70 min to Årstaängsvägen 21B.
