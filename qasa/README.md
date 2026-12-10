@@ -47,3 +47,26 @@ Pick: **Vintrosagatan 12** – 2 min to metro (Hagsätra, green line to Gullmars
 | Harald Linds Väg 32 | Ljusterö | 12577 | 3 | 84 | https://qasa.com/se/en/home/1501808 |
 | Vallagränd 13 | Haninge | 9689 | 3 | 50 | https://qasa.com/se/en/home/1501766 |
 | Sparres väg 23 | Upplands-Bro | 9370 | 3 | 61 | https://qasa.com/se/en/home/1500871 |
+
+---
+
+# Run 2026-12-10 (new listing set, 277 homes; first ~34 + 3+ room ones readable)
+
+Note: all IDs from the earlier run are gone; this is a fresh set. Commute times are estimates.
+
+## Opened in detail
+| Address | Rent | Rooms / m² | Dishwasher | Balcony | Notes | Link |
+|---|---|---|---|---|---|---|
+| **Tegelängsvägen 18B, Botkyrka (Slagsta Strand)** | 12,700 (-2,500 in 2027 → ~10.2k) | 3 / 65, 1st floor | yes | yes | heating incl., until further notice, move-in now. District is mixed/immigrant-heavy – your call. ~45 min to work | https://qasa.com/se/en/home/1524652 |
+| **Segersällsvägen 31, Järfälla** | 10,733 (20% discount until 2027-05-31, 10% to 2027-12-31, full rent ~13.4k from 2028) | 3 / 49, 3rd floor | yes | yes | heating incl., new build, until further notice. ~60 min to work | https://qasa.com/se/en/home/1524614 |
+| Sjöfrökens väg 13A, Botkyrka | 12,898 (-3,000 in 2027) | 3 / 70 | yes | patio | same development as above | https://qasa.com/se/en/home/1524642 |
+| Sjöfrökens väg 11, Botkyrka | 12,619 (-3,000 in 2027) | 3 / 69 | yes | patio | same development | https://qasa.com/se/en/home/1524640 |
+| Olshammarsgatan 40, Bandhagen | 9,932 | 2 / 62, 6th floor | not mentioned | yes | no office room; water+heating incl.; move-in 2027-02-16 | https://qasa.com/se/en/home/1523363 |
+
+## Best: Tegelängsvägen 18B (largest 3-room, dishwasher + balcony, cheap during 2027). Runner-up: Segersällsvägen 31 (cheapest 3-room, but only 49 m², discount fades).
+
+## Seen in list, not opened
+3+ rooms: Landåstråket 5A Järfälla 12,361 3r/47 (/home/1525286); Södersätravägen 43 Sollentuna 12,667 3r/53 (/home/1524457); Bollmorabacken 10 Tyresö 12,635 3r/55 (/home/1522017); Klövjestigen 10 Skogås 12,949 3r/67 (/home/1522424)
+2 rooms (no office): Hanvedens allé 23 Tullinge 10,759/40 (1525853); Cervins väg 15 Stockholm 8,092/47 (1525743); Enköpingsvägen 23A Järfälla 12,837/53 (1525650); Utsiktsvägen 9B Nynäshamn 10,946/73 (1525402), 8,282/40 (1525385), 10,328/59 (1524493); Utsiktsvägen 8D 9,903/55 (1525379); Stålbogavägen 68 Bandhagen 8,740/55 (1525272); Ribby Allé 136C 11,765/59 (1525242); Ribby Allé 100 11,616/58 (1525241); Hjortronvägen 24 Kungsängen 12,033/46 (1525228); Mejeriets väg 7E Märsta 9,826/48 (1525203); Rudsjöterrassen 6 Haninge 12,944/50 (1525101); Rullstensvägen 81 Botkyrka 11,749/56 (1524980); Sätraängsvägen 10 Danderyd 11,130/67 (1524955); Lindblomsgränd 4 Hässelby 10,713/44 (1524922); Trollsländevägen 12 Tumba 12,291/49 (1524680); Skäcklingevägen 20 Tumba 11,810/46 (1524679); Tegelängsvägen 6 Botkyrka 11,724/65 (1524653); Hjortronvägen 26 Kungsängen 12,285/48 (1524647), 12,104/46 (1524646); Dansbanevägen 4 Kungsängen 11,249/41 (1524645), 11,067/40 (1524643); Tegelängsvägen 28 10,190/51 (1524639); Sjöfrökens väg 15 10,911/49 (1524635); Sjöfrökens väg 4 10,469/53 (1524626, 1524625)
+Link pattern: https://qasa.com/se/en/home/<id>
+Coverage gap: the ~240 listings between positions 31 and the 3+-room tail were only partly scanned.
