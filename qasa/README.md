@@ -47,3 +47,22 @@ Pick: **Vintrosagatan 12** – 2 min to metro (Hagsätra, green line to Gullmars
 | Harald Linds Väg 32 | Ljusterö | 12577 | 3 | 84 | https://qasa.com/se/en/home/1501808 |
 | Vallagränd 13 | Haninge | 9689 | 3 | 50 | https://qasa.com/se/en/home/1501766 |
 | Sparres väg 23 | Upplands-Bro | 9370 | 3 | 61 | https://qasa.com/se/en/home/1500871 |
+
+---
+## Run 2026-12-13 (fresh listing IDs, 281 homes reported; only first ~35 readable via fetch)
+Listings now have new IDs (15268xx / 15265xx); the old 15xxxxx links above may be gone. Commute times are estimates, not route-planner verified.
+
+| Rank | Address | Rent | Rooms / m² | Dishwasher | Balcony | Included | End date | Est. commute | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | Sjöfrökens väg 11, Botkyrka (2nd fl) | 10,330 (2,500 off during 2027) | 3 / 52 | yes | yes | heating | until further notice | ~60-75 min (bus to Fittja + commuter/metro) | https://qasa.com/se/en/home/1526560 |
+| 2 | Tegelängsvägen 18B, Botkyrka (1st fl) | 12,700 (2,500 off during 2027) | 3 / 65 | yes | yes | heating | until further notice | ~60-75 min (Slagsta strand 450 m) | https://qasa.com/se/en/home/1526572 |
+| 3 | Sjöfrökens väg 11, Botkyrka | 12,619 (3,000 off during 2027) | 3 / 69 | yes | patio/unclear | heating | until further notice | ~60-75 min | https://qasa.com/se/en/home/1526564 |
+| 4 | Hagsätra Torg 10, Bandhagen (4th fl) | 12,569 | 3 / 78 | not mentioned | no | water, heating, TV | until further notice | ~45-55 min (metro 2 min walk) | https://qasa.com/se/en/home/1526485 |
+
+Pick: **Sjöfrökens väg 11 (1526560)** - cheapest 3-room, dishwasher + balcony, available now. Caveat: area is Botkyrka (Slagsta/Fittja); check it fits your district preference and verify the commute. Fallback: Hagsätra Torg 10 (best commute, biggest, no balcony, higher rent).
+
+Also seen, not opened (3 rooms): Sjöfrökens väg 13A, Botkyrka 12,898 / 70 m² https://qasa.com/se/en/home/1526575 ; Landåstråket 5A, Järfälla 12,361 / 47 m² https://qasa.com/se/en/home/1525286
+
+Seen, 2 rooms (no office): Segersällsvägen 45 Järfälla 10,550 /1526887, 10,309 /1526685, 10,336 /1526684, 10,206 /1526683; Segersällsvägen 39 /1526640, 41 /1526638, /1526637; Storvretsvägen 107 Skogås /1526710, /1526708 (9,333, 40 m²); Storvretsvägen 105 /1526707; Klövjestigen 10 /1526709, 8 /1526706; Hjortronvägen 26 Kungsängen /1526677, /1526675; Dansbanevägen 4 /1526671; Skäcklingevägen 20 Tumba /1526629, /1526626; Trollsländevägen 5B /1526628, 8 /1526622 (all under https://qasa.com/se/en/home/<id>). Storvretsvägen 107 3-room 12,833 / 66 m²: /1526714.
+
+Note: direct API probing was blocked in this run, so only the public pages were read.
