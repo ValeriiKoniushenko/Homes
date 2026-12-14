@@ -47,3 +47,6 @@ Pick: **Vintrosagatan 12** – 2 min to metro (Hagsätra, green line to Gullmars
 | Harald Linds Väg 32 | Ljusterö | 12577 | 3 | 84 | https://qasa.com/se/en/home/1501808 |
 | Vallagränd 13 | Haninge | 9689 | 3 | 50 | https://qasa.com/se/en/home/1501766 |
 | Sparres väg 23 | Upplands-Bro | 9370 | 3 | 61 | https://qasa.com/se/en/home/1500871 |
+
+## Run log
+- 2026-12-14: Re-run blocked — qasa.com returns HTTP 429 "Vercel Security Checkpoint" for both curl and headless Chromium. No new homes checked; ranking above is unchanged and may be stale (listings could be gone).
