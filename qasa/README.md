@@ -2,10 +2,34 @@
 
 Search: https://qasa.com/se/en/find-home?searchAreas=Stockholm_County~~se&minRoomCount=2&minSquareMeters=40&maxSquareMeters=110&maxRoomCount=5&minMonthlyCost=5000&maxMonthlyCost=13000&sharedHome=privateHome&contractTypes=firstHand&rules=pets
 
-Criteria: rent ≤13k all-in (ideal 11–12k), ≥3 rooms (bedroom + living + small office, extra room = bonus), ≤~70 min to Årstaängsvägen 21B.
+Criteria: rent <=13k (ideal 11-12k), >=3 rooms (bedroom + living + small office), <=~70 min to Arstaangsvagen 21B, open-ended contract, pets OK. Nice: dishwasher, balcony.
 
-**Coverage caveat:** the page reports 289 homes but only the first ~34 were readable (infinite scroll / rate limiting). Re-run later to cover the rest. Commute times are estimates (not verified with a route planner).
+## Run 2026-12-15 (275 homes reported; all list pages read, 6 opened in detail)
+Commute times are estimates, not checked with a route planner. Listing IDs are new vs. the earlier run (1503xxx), so the older table below is probably stale.
 
+### Opened in detail
+| Rank | Address | Rent | Rooms / m2 | Dishwasher | Balcony | Start | Notes | Link |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Sjofrokens vag 11, Botkyrka (Slagsta Strand) | 10,330 | 3 / 52 | yes | yes | now | New build. Rent discounted 2,500 during 2027, so ~12,830 afterwards. Open-ended. Area is Slagsta/Norsborg: check you are happy with it. ~50-60 min | https://qasa.com/se/en/home/1526560 |
+| 2 | Landagatan 5C, Jarfalla (Barkarbystaden) | 12,377 | 3 / 47 | yes | yes | 2027-03-01 | 10% discount first 12 months, then 13,752. Small. ~60-70 min | https://qasa.com/se/en/home/1528668 |
+| 3 | Hagsatra Torg 10, Bandhagen | 12,569 | 3 / 78 | ? | no | 2027-03-01 | Big, 2 min to metro, 4th floor. Water, heating, TV included. ~45-55 min | https://qasa.com/se/en/home/1526485 |
+| 4 | Ormbergsvagen 28, Sigtuna | 11,222 | 3 / 79 | ? | yes | 2027-03-01 | 2 bedrooms (best layout), but too far (~85-90 min) | https://qasa.com/se/en/home/1528233 |
+
+**Pick: Sjofrokens vag 11 (1526560)** if the area is OK for you (cheap, dishwasher + balcony, move in now). Otherwise Hagsatra Torg 10 for space, or Landagatan 5C for dishwasher + balcony.
+
+### Other 3-room homes (not opened)
+| Address | Area | Rent | Rooms | m2 | Link |
+|---|---|---|---|---|---|
+| Sjofrokens vag 13A | Botkyrka | 12898 | 3 | 70 | https://qasa.com/se/en/home/1526575 |
+| Tegelangsvagen 18B | Botkyrka | 12700 | 3 | 65 | https://qasa.com/se/en/home/1526572 |
+| Sjofrokens vag 11 | Botkyrka | 12619 | 3 | 69 | https://qasa.com/se/en/home/1526564 |
+| Storvretsvagen 107 | Skogas | 12833 | 3 | 66 | https://qasa.com/se/en/home/1526714 |
+
+### 2-room homes seen (no office; not opened)
+Cheapest/largest: Ormbergsvagen 2 Sigtuna 8925/63m2 (1525934); Askersundsgatan 6 Bandhagen 9185/60 (1525944); Aprikosgatan 30 Stockholm 9821/60 (1526207); Bavardammsgrand 12 Bandhagen 10902/71 (1525918); Ribby Alle 120B Stockholm 12059/59 (1526484); Segersallsvagen 39-45 Jarfalla ~9.9-10.6k/46-52 (1526637, 1526638, 1526640, 1526683, 1526684, 1526685, 1526887, 1528211); Skogas Storvretsvagen/Klovjestigen 9.3-11.4k (1526706-1526710); Sjofrokens vag 1/4/7/13/15 Botkyrka 10.0-12.4k (1526537-1526571); Hjortronvagen 26 / Dansbanevagen 4 Kungsangen (1526671, 1526675, 1526677); Skacklingevagen 20 / Trollslandevagen Tumba (1526626, 1526628, 1526629, 1526622); Ciderfabrikens vag Sigtuna (1525909, 1525910, 1525928, 1525936); Vardovagen 49/53 Stockholm (1528064, 1528087); Iris vag 8 Handen (1528799); Diagonalgatan 7 Jarfalla (1528283); Edovagen 2B Saltsjo-Boo (1528004); Solstigen 37 Sollentuna (1527981); Soderby gards vag 58 Ronninge (1526556); Hanvedens alle 23 Tullinge (1525853); Enkopingsvagen 23A Jarfalla (1525650); Utsiktsvagen 9B Nynashamn (1525402). Roentgenvagen 1 Huddinge (1528145) is student housing. All links: https://qasa.com/se/en/home/<id>
+
+---
+## Earlier run (likely stale)
 ## Top picks (opened in detail)
 | Rank | Address | Rent | Rooms / m² | Included | Not included | Available | Est. all-in | Link |
 |---|---|---|---|---|---|---|---|---|
