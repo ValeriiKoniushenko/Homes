@@ -47,3 +47,25 @@ Pick: **Vintrosagatan 12** – 2 min to metro (Hagsätra, green line to Gullmars
 | Harald Linds Väg 32 | Ljusterö | 12577 | 3 | 84 | https://qasa.com/se/en/home/1501808 |
 | Vallagränd 13 | Haninge | 9689 | 3 | 50 | https://qasa.com/se/en/home/1501766 |
 | Sparres väg 23 | Upplands-Bro | 9370 | 3 | 61 | https://qasa.com/se/en/home/1500871 |
+
+---
+## Update 2026-12-16 (second run)
+Page reported ~269 homes; ~59 readable (text truncated). Listing IDs have rotated since the first run (new ids are 15xxxxx; links via https://qasa.com/se/en/home/<id>). Commute times are estimates, not verified.
+
+### New top pick
+| Address | Rent | Rooms / m² | Included | Notes | Link |
+|---|---|---|---|---|---|
+| **Hyggesvägen 9, Södertälje** | 10,117 | 5 / 103 | water, heating, cable TV | glazed balcony + patio, move in now, unrenovated, dishwasher not mentioned. Pendeltåg Södertälje C -> Årstaberg ~25-30 min (+ local leg to station) => likely within 70 min. **Check the exact district** (not stated; Södertälje has areas you may want to avoid) | https://qasa.com/se/en/home/1528904 |
+
+### Other opened
+| Address | Rent | Rooms / m² | Dishwasher | Balcony | Notes | Link |
+|---|---|---|---|---|---|---|
+| Ormbergsvägen 28, Sigtuna | 11,222 | 3 / 79 (2 bedrooms) | ? | yes | heating only incl. (+248 water); 2 bedrooms = small office possible; commute probably 70+ min | https://qasa.com/se/en/home/1528233 |
+| Forvägen 5, Fittja | 11,351 | 3 / 78 | yes | yes | renovation before move-in 2027-05-01; Fittja = likely area to avoid | https://qasa.com/se/en/home/1529351 |
+| Forvägen 19, Fittja | 12,750 | 4 / 88 | yes | yes | renovation, move-in 2027-05-01; Fittja | https://qasa.com/se/en/home/1529473 |
+| Cylindergränd 50, Stockholm | 12,240 | 4 / 99 (2 floors) | no info | yes | unrenovated, heating only incl.; move-in 2027-04-01 | https://qasa.com/se/en/home/1529345 |
+| Hagsätra Torg 10, Bandhagen | 12,569 | 3 / 78 | no info | no | 2 min to metro | https://qasa.com/se/en/home/1526485 |
+| Björnövägen 2, Södertälje (Hovsjö) | 10,100 | 3 / 49 | no info | no info | 2 small rooms, renovated 2024; Hovsjö likely area to avoid | https://qasa.com/se/en/home/1528916 |
+
+### Seen in list, not opened (2-room unless noted)
+Hanvedens allé 23 Tullinge 10,626 /40m² https://qasa.com/se/en/home/1529575 ; Vallagränd 11 Haninge 8,330 /40 https://qasa.com/se/en/home/1529494 ; Aprikosgatan 60 Stockholm 9,396 /60 https://qasa.com/se/en/home/1529486 ; Ladugårdsgatan 25 12,616 /46 https://qasa.com/se/en/home/1529468 ; Ribby Allé 130D 12,059 /59 https://qasa.com/se/en/home/1529337 ; Rustningsgränd 6 12,393 /59 https://qasa.com/se/en/home/1529336 ; Veddestabron 8A Järfälla 3r 12,394 /47 https://qasa.com/se/en/home/1529176 ; Tumba 1529107/1529106/1529105/1529104 ; Spånga 1529096, 1529091 ; Botkyrka (Sjöfrökens väg) 1529072 (2r 10,330), 1529069 (3r 12,619), 1529067 (3r 12,898), 1529066, 1529058, 1529056, 1529055, 1529054 ; Kungsängen 1529003, 1529000 ; Järfälla Segersällsvägen 1528976, 1528975, 1528974, 1528973, 1528962, 1528960, 1528211, 1526887 ; Södertälje 1528924 (Turingelunden 3, 2r 52m² 9,058), 1528917 (Fornhöjdsvägen 78, 2r 59m² 9,152), 1528909 (Fornhöjdsvägen 72, 2r 62m² 9,701) ; Handen 1528799 ; Järfälla 1528668 (Landågatan 5C 3r 47m² 12,377), 1528283 ; Vardövägen 53/49 Stockholm 1528087/1528064 ; Edövägen 2B 1528004 ; Solstigen 37 Sollentuna 1527981 ; Skogås 1526714, 1526710, 1526709, 1526708, 1526707, 1526706 ; Rönninge 1528 -> Söderby gårds väg 58 1526556 (2r 60m² 11,900) ; Ribby Allé 120B 1526484 ; Askersundsgatan 6 Bandhagen 1525944 (2r 60m² 9,185) ; Ciderfabrikens väg 19 Sigtuna 1525936.
