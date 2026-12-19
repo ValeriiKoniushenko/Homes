@@ -2,6 +2,43 @@
 
 Search: https://qasa.com/se/en/find-home?searchAreas=Stockholm_County~~se&minRoomCount=2&minSquareMeters=40&maxSquareMeters=110&maxRoomCount=5&minMonthlyCost=5000&maxMonthlyCost=13000&sharedHome=privateHome&contractTypes=firstHand&rules=pets
 
+Criteria: rent ≤13k (ideal 11–12k), ≥3 rooms (bedroom + living + small office; extra = bonus), ≤~70 min to Årstaängsvägen 21B (next to Årstaberg station, so commuter trains from Södertälje/Järfälla/Bro land right there), end date "until further notice", pets OK. Nice: dishwasher, balcony. Avoid heavily Arabic-speaking districts (my judgment: Ronna, Fittja/Norsborg, Slagsta are flagged ⚠).
+
+Run 2 (2026-12-19): used the same search with minRoomCount=3 -> 39 homes, all visible. Commute times are estimates, not route-planner verified. Bedroom counts are not stated in any listing (floor-plan PDFs only), so check the plan.
+
+## Top picks (opened in detail, run 2)
+| Rank | Address | Rent | Rooms / m² | Dishwasher | Balcony | Included | Available | Notes | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | Fornhöjdsvägen 70, Södertälje (Fornhöjden) | 11,664 | 4 / 75 | yes | yes | water, heating, TV | now | renovated 2018; bus to Södertälje commuter train -> Årstaberg, ~55-65 min; not in Ronna | https://qasa.com/se/en/home/1363028 |
+| 2 | Malmvägen 12, Järfälla (Kolarängen) | 9,922 | 4 / 91 | optional | yes | heating | 2027-02-01 | cheapest per m², not renovated, water metered; bus + pendeltåg via Jakobsberg, ~60-70 min (tight) | https://qasa.com/se/en/home/1530895 |
+| 3 | Hyggesvägen 9, Södertälje (Ronna ⚠) | 10,117 | 5 / 103 | not stated | glazed | water, heating, TV | now | best space/price, guest room likely; not renovated | https://qasa.com/se/en/home/1528904 |
+| 4 | Hyggesvägen 3, Södertälje (Ronna ⚠) | 11,643 | 3 / 79 | yes | yes | water, heating, TV | now | renovated 2019 | https://qasa.com/se/en/home/1455660 |
+| 5 | Sparres väg 13, Bro | 10,125 | 3 / 61 | yes | yes | heating, internet | now | built 2022, washer-dryer; water metered; parking 649; 1.5 km to station | https://qasa.com/se/en/home/1530098 |
+| 6 | Prästgårdsvägen 11, Södertälje (Geneta) | 8,886 | 3 / 77 | not listed | yes | water, heating, TV | now | 6th floor, elevator; cheapest | https://qasa.com/se/en/home/1521792 |
+
+**Pick: Fornhöjdsvägen 70** – 4 rooms (room for bedroom + living + office + maybe guest), 11.7k, dishwasher + balcony, move-in now. Runner-up Malmvägen 12 if you can wait to Feb and want ~9.9k.
+
+## Other opened
+| Address | Rent | Rooms / m² | DW | Balc | Avail | Verdict | Link |
+|---|---|---|---|---|---|---|---|
+| Hyggesvägen 6, Södertälje (Ronna ⚠) | 11,813 (2,500 off for 24 mo) | 3 / 79 | yes | yes | now | ok, Ronna | https://qasa.com/se/en/home/1521722 |
+| Forvägen 5, Fittja ⚠ | 11,351 | 3 / 78 | yes | yes | 2027-05 | far-off date, renovation | https://qasa.com/se/en/home/1529351 |
+| Forvägen 13, Fittja ⚠ | 12,035 | 3 / 86 | yes | yes | 2027-04 | far-off date | https://qasa.com/se/en/home/1530091 |
+| Forvägen 19, Fittja ⚠ | 12,750 | 4 / 88 | yes | yes | 2027-05 | far-off date, pricey | https://qasa.com/se/en/home/1529473 |
+| Cylindergränd 50, Järfälla | 12,240 | 4 / 99 | n/a | yes | 2027-04 | pricey, 2-storey | https://qasa.com/se/en/home/1529345 |
+| Sjöfrökens väg 11, Botkyrka ⚠ | 12,619 (3k discount only 2027) | 3 / 69 | yes | patio? | now | rent is really 15.6k after 2027 -> skip | https://qasa.com/se/en/home/1531003 |
+| Hagsätra Torg 10, Bandhagen | 12,569 | 3 / 78 | n/a | no | 2027-03 | no balcony, pricey | https://qasa.com/se/en/home/1526485 |
+
+## Seen in list, not opened (3+ rooms)
+Storvretsvägen 107 Skogås 12,833 3r/66 https://qasa.com/se/en/home/1530950 · Tant Gröns Väg 3 Uttran 12,007 3r/55 .../1530889 · Veddestabron 8A Järfälla 12,394 3r/47 .../1529176 · Björnövägen 2 Södertälje 10,100 3r/49 .../1528916 · Landågatan 5C Järfälla 12,377 3r/47 .../1528668 · Landåstråket 5A Järfälla 12,361 3r/47 .../1525286 · Smidesvägen 4A Vallentuna 9,549 3r/55 .../1520376 · Backluravägen 31C Nynäshamn 11,213 3r/80 .../1517938 · Vallagränd 13 Haninge 9,882 3r/50 .../1514176 · Telivägen 7/13/15, Backluravägen 29B, Utsiktsvägen 8D Nynäshamn (too far, ~80+ min) · Planetvägen 66C, Kustvägen 11A/11C, Skärstavägen 6A Norrtälje (too far) · Stationsmästargatan 12 Järfälla 12,830 3r/53 .../1505963 · Steninge Slottsväg 149A Sigtuna 10,659 3r/69 .../1504819 · Harald Linds Väg 28/32 Ljusterö (too far) · Prästgårdsvägen 13 Södertälje 11,793 3r/77 .../1403391 · Hyggesvägen 14 Södertälje 11,644 3r/79 .../1403211 · Klockvägen 3 Tyresö 12,000 3r/55 .../1361463 (all links prefix https://qasa.com/se/en/home/)
+
+2-room homes (no office room) skipped; see history below.
+
+---
+# History: run 1 (2026-11-09) – many of these may no longer be listed
+
+Search: https://qasa.com/se/en/find-home?searchAreas=Stockholm_County~~se&minRoomCount=2&minSquareMeters=40&maxSquareMeters=110&maxRoomCount=5&minMonthlyCost=5000&maxMonthlyCost=13000&sharedHome=privateHome&contractTypes=firstHand&rules=pets
+
 Criteria: rent ≤13k all-in (ideal 11–12k), ≥3 rooms (bedroom + living + small office, extra room = bonus), ≤~70 min to Årstaängsvägen 21B.
 
 **Coverage caveat:** the page reports 289 homes but only the first ~34 were readable (infinite scroll / rate limiting). Re-run later to cover the rest. Commute times are estimates (not verified with a route planner).
