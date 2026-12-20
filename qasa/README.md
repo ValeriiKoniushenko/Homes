@@ -47,3 +47,18 @@ Pick: **Vintrosagatan 12** – 2 min to metro (Hagsätra, green line to Gullmars
 | Harald Linds Väg 32 | Ljusterö | 12577 | 3 | 84 | https://qasa.com/se/en/home/1501808 |
 | Vallagränd 13 | Haninge | 9689 | 3 | 50 | https://qasa.com/se/en/home/1501766 |
 | Sparres väg 23 | Upplands-Bro | 9370 | 3 | 61 | https://qasa.com/se/en/home/1500871 |
+
+## Run 2026-12-20 (via web-fetch; qasa.com blocks direct/headless access with a Vercel checkpoint)
+Page reports 278 homes; only ~60 list rows readable. Newly opened in detail:
+
+| Address | Rent | Rooms / m² | Dishwasher | Balcony | Available | Notes | Link |
+|---|---|---|---|---|---|---|---|
+| **Sparres väg 13, Bro** | 10,125 | 3 / 61 | yes | yes | now, until further notice | built 2022, heating+internet incl. (hot water may be metered), 2nd floor. Pendeltåg Bro→Årstaberg ≈ 40–45 min (estimate) | https://qasa.com/se/en/home/1530098 |
+| Malmvägen 12, Stockholm | 9,922 | 4 / 91 | optional | yes | 2027-02-01 | district unknown – verify commute; electricity/water extra; no viewing | https://qasa.com/se/en/home/1530895 |
+| Cylindergränd 50, Stockholm | 12,240 | 4 / 99 | not mentioned | yes | 2027-04-01 | 2-storey, not renovated; district unknown | https://qasa.com/se/en/home/1529345 |
+| Forvägen 13, Fittja | 12,035 | 3 / 86 | yes | yes | 2027-04-01 | to be renovated; Fittja – likely a district you'd avoid | https://qasa.com/se/en/home/1530091 |
+| Sjöfrökens väg 11, Botkyrka | 12,619 | 3 / 69 | yes | patio/balcony | now | 3,000 discount in 2027; electricity extra | https://qasa.com/se/en/home/1531003 |
+
+Seen in list, not opened: Tant Gröns Väg 3 Uttran 12,007 3r/55 (/home/1530889), Veddestabron 8A Järfälla 12,394 3r/47 (/home/1529176), Forvägen 19 4r/88 12,750 (/home/1529473); plus 2-room: Sjöfrökens väg 4 (1531015, 1531009, 1530996, 1530994), Tegelängsvägen 28 (1531011, 1531010), Sjöfrökens väg 15 (1530998), Trollsländevägen 5B/8 (1530976, 1530964), Skäcklingevägen 20 (1530972, 1530970), Tant Gröns Väg 5 (1530965), Klövjestigen 8/10 (1530959, 1530955), Storvretsvägen 105/107 (1530958, 1530957, 1530954, 1530950), Skogängsvägen 11A (1530949).
+
+**New best pick: Sparres väg 13, Bro** – 3 rooms for 10.1k with dishwasher + balcony, available now. Runner-up: Malmvägen 12 (4 rooms, 9.9k) if its location checks out.
