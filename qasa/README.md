@@ -47,3 +47,26 @@ Pick: **Vintrosagatan 12** – 2 min to metro (Hagsätra, green line to Gullmars
 | Harald Linds Väg 32 | Ljusterö | 12577 | 3 | 84 | https://qasa.com/se/en/home/1501808 |
 | Vallagränd 13 | Haninge | 9689 | 3 | 50 | https://qasa.com/se/en/home/1501766 |
 | Sparres väg 23 | Upplands-Bro | 9370 | 3 | 61 | https://qasa.com/se/en/home/1500871 |
+
+## Run 2026-12-21 – new finds (list pages 2+; listing IDs now 15xxxxx ones are older/stale)
+Newer listings (IDs 1529xxx–1532xxx) were read this run. Most are 2-room. Candidates with 3+ rooms:
+
+| Address | Area | Rent | Rooms / m² | Available | Notes | Link |
+|---|---|---|---|---|---|---|
+| **Malmvägen 12** | "Stockholm" (Willhem; exact district unverified, bus-only) | 9,922 | 4 / 91 | 2027-02-01 | Balcony, dishwasher optional, heating incl. (warm water metered, electricity extra), pets OK, until further notice. Cheapest + biggest. **Commute must be checked** – only bus stops listed (547/560/560X), no metro. | https://qasa.com/se/en/home/1530895 |
+| Sparres väg 13 | Bro (Upplands-Bro) | 10,125 | 3 / 61 | now | Built 2022, balcony, dishwasher, washer+dryer, heating+internet incl. Far NW: likely >70 min via commuter train (Bro→Stockholm C ~30 min + transfer to Årsta) – borderline. | https://qasa.com/se/en/home/1530098 |
+| Forvägen 13 | Fittja | 12,035 | 3 / 86 | 2027-04-01 | Dishwasher, balcony, metro 188 m, water+heating incl.; being renovated. Fittja = area you may want to avoid. | https://qasa.com/se/en/home/1530091 |
+| Tant Gröns Väg 3 | Uttran | 12,007 | 3 / 55 | 2027-04-01 | Not opened | https://qasa.com/se/en/home/1530889 |
+| Veddestabron 8A | Järfälla | 12,394 | 3 / 47 | 2027-03-01 | Small, not opened | https://qasa.com/se/en/home/1529176 |
+| Storvretsvägen 107 | Skogås | 12,833 | 3 / 66 | 2026-12-18 | Not opened | https://qasa.com/se/en/home/1530950 |
+| Sjöfrökens väg 11 | Botkyrka | 12,619 | 3 / 69 | 2026-12-18 | Not opened | https://qasa.com/se/en/home/1531003 |
+
+### Current recommendation
+1. **Malmvägen 12 (4 rooms, 91 m², 9,922)** – far under budget with a spare room for the cabinet; verify commute and district first.
+2. **Vintrosagatan 12, Bandhagen** (earlier run, 11,369) – safest known commute.
+3. Sparres väg 13, Bro – best-equipped, commute borderline.
+
+### 2-room cheap options seen this run (no dedicated office)
+Ormbergsvägen 32 Sigtuna 9,186/60 m² (…/1530890); Ormbergsvägen 3 Sigtuna 7,800/62 m² (…/1530917); Aprikosgatan 60 Stockholm 9,396/60 m² (…/1529486); Storvretsvägen 105/107 & Klövjestigen 10 Skogås 9.3–9.8k (…/1530958, 1530957, 1530955); Vallagränd 11 Haninge 8,330/40 m² (…/1529494); Bryggargatan 6C Nynäshamn 7,964 (…/1529637). Others seen (all 2 rooms, 10–13k): Kristinebergsvägen 5 (1532232), Kista alléväg 36 (1532188), Centrumvägen 8F (1532146), Edövägen 2B (1531842), Segersällsvägen 39/41/45 Järfälla (1530923, 1530922, 1530920, 1530918, 1530916, 1530915), Hjortronvägen 26/28 & Dansbanevägen 6 Kungsängen, Riddarvägen 6, Husarvägen 36, Blinkersgatan 25, Vardövägen 49, Ribby Allé 130D, Rustningsgränd 6, Ladugårdsgatan 25 (Stockholm), Skäcklingevägen 20 & Trollsländevägen 5B/8 Tumba, Tant Gröns Väg 2/5/7, Sandstuguvägen 14, Elsa Beskows Torg 5 Uttran, Skogängsvägen 11A Spånga, Skrinnarstigen 2B, Hanvedens allé 23 Tullinge, Pettersbergsvägen 10 Kungsängen. Link pattern: https://qasa.com/se/en/home/<id>.
+
+Coverage: ~59 of ~276 listings read this run (page text truncated); commute times unverified.
