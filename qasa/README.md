@@ -47,3 +47,29 @@ Pick: **Vintrosagatan 12** – 2 min to metro (Hagsätra, green line to Gullmars
 | Harald Linds Väg 32 | Ljusterö | 12577 | 3 | 84 | https://qasa.com/se/en/home/1501808 |
 | Vallagränd 13 | Haninge | 9689 | 3 | 50 | https://qasa.com/se/en/home/1501766 |
 | Sparres väg 23 | Upplands-Bro | 9370 | 3 | 61 | https://qasa.com/se/en/home/1500871 |
+
+## Run 2026-12-22 (newer listings, IDs 15309xx–15328xx)
+Access note: curl/Playwright are blocked by Vercel bot check; only WebFetch worked. It read ~31 of 287 homes (first 100k chars) plus the 3+ room ones in the next chunk. **Commute times NOT verified** (SL planner not used) – check before applying. Rents are all-in for heating (+water where stated); electricity/internet extra. All "until further notice", pets welcome.
+
+| Rank | Address | Rent | Rooms / m² | Included | Dishwasher | Balcony | Move-in | Link |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Malmvägen 12, Stockholm (Willhem; area to confirm) | 9,922 | 4 / 91 | heating (water metered separately) | optional | yes | 2027-02-01 | https://qasa.com/se/en/home/1530895 |
+| 2 | Olshammarsgatan 61, Bandhagen/Hagsätra | 10,776 | 3 / 76 | heating, warm water, cable | not mentioned | yes | 2027-02-01 | https://qasa.com/se/en/home/1532627 |
+| 3 | Glanshammarsgatan 50, Bandhagen/Hagsätra (2nd fl.) | 11,354 | 3 / 76 | heating, warm water, cable | not mentioned | yes | 2027-02-01 | https://qasa.com/se/en/home/1532611 |
+| 4 | Hagsätra Torg 21 (5th fl.) | 12,501 | 3 / 84 | heating, warm water, cable | not mentioned | yes | 2027-03-01 | https://qasa.com/se/en/home/1532602 |
+| 5 | Glanshammarsgatan 41 (7th fl.) | 12,198 | 3 / 81 | heating, warm water, cable | not mentioned | no | 2027-03-01 | https://qasa.com/se/en/home/1532589 |
+
+Caveat: Hagsätra/Rågsväg is on the police "utsatta områden" list (per earlier list) – check against your district preference. Malmvägen 12 is the best fit on paper (4 rooms = bedroom + living + office + guest, cheapest); verify location, commute and selection.
+
+### Other homes seen this run (not opened)
+| Address | Area | Rent | Rooms | m² | Link |
+|---|---|---|---|---|---|
+| Riddarvägen 12 | Stockholm | 11579 | 2 | 53 | https://qasa.com/se/en/home/1532811 |
+| Riddarvägen 12 | Stockholm | 11579 | 2 | 53 | https://qasa.com/se/en/home/1532612 |
+| Rustningsgränd 2 | Stockholm | 11696 | 2 | 53 | https://qasa.com/se/en/home/1532610 |
+| Vardövägen 57 | Stockholm | 9455 | 2 | 58 | https://qasa.com/se/en/home/1532617 |
+| Kvarntorpsgränd 5 | Bandhagen | 8826 | 2 | 62 | https://qasa.com/se/en/home/1532632 |
+| Elsa Beskows Torg 5 | Uttran | 12392 | 3 | 54 | https://qasa.com/se/en/home/1532273 |
+| Sjöfrökens väg 11 | Botkyrka | 12619 | 3 | 69 | https://qasa.com/se/en/home/1531003 |
+| Storvretsvägen 107 | Skogås | 12833 | 3 | 66 | https://qasa.com/se/en/home/1530950 |
+| Other 2-room homes (Norrtälje, Södertälje, Nynäshamn, Vallentuna, Nykvarn, Saltsjö-boo, Botkyrka, Tumba, Uttran) | – | 7.2–12.8k | 2 | 41–70 | IDs 1532809, 1532728, 1532242, 1532232, 1532146, 1531842, 1531015–1530994, 1530976–1530964, 1532271, 1530965 |
