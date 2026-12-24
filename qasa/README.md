@@ -47,3 +47,21 @@ Pick: **Vintrosagatan 12** – 2 min to metro (Hagsätra, green line to Gullmars
 | Harald Linds Väg 32 | Ljusterö | 12577 | 3 | 84 | https://qasa.com/se/en/home/1501808 |
 | Vallagränd 13 | Haninge | 9689 | 3 | 50 | https://qasa.com/se/en/home/1501766 |
 | Sparres väg 23 | Upplands-Bro | 9370 | 3 | 61 | https://qasa.com/se/en/home/1500871 |
+
+## Run 2026-12-24 (new findings)
+The list now uses new IDs (15330xx+); only ~25 of 288 listings were readable again (page truncated). Coverage still partial.
+
+| Address | Rent | Rooms / m² | Included | Notes | Available | Link |
+|---|---|---|---|---|---|---|
+| **Malmvägen 12, "Stockholm"** | 9,922 | 4 / 91 | heating (water metered, billed extra) | Balcony, 1 flight up, optional dishwasher, Willhem, no viewing, not renovated. **Exact district NOT verified** (web search found no match) – check location/commute before applying | 2027-02-01 | https://qasa.com/se/en/home/1530895 |
+| Olshammarsgatan 61, Bandhagen | 10,776 | 3 / 76 | water, heating, cable TV | Balcony, no dishwasher mentioned | 2027-02-01 | https://qasa.com/se/en/home/1532627 |
+| Glanshammarsgatan 50, Bandhagen | 11,354 | 3 / 76 | water, heating, cable TV | Balcony, 2nd floor, kitchen to be replaced | 2027-02-01 | https://qasa.com/se/en/home/1532611 |
+| Glanshammarsgatan 41, Bandhagen | 12,198 | 3 / 81 | – | not opened | 2027-03-01 | https://qasa.com/se/en/home/1532589 |
+| Hagsätra Torg 21, Bandhagen | 12,501 | 3 / 84 | – | not opened | 2027-03-01 | https://qasa.com/se/en/home/1532602 |
+| Sjöfrökens väg 11, Botkyrka | 12,619 (-3,000 during 2027) | 3 / 69 | heating | Dishwasher yes, patio, elevator; far south | now | https://qasa.com/se/en/home/1533381 |
+| Bryggargatan 6B, Nynäshamn | 12,835 | 4 / 88 | – | too far (>70 min likely) | 2027-04-01 | https://qasa.com/se/en/home/1533023 |
+| Elsa Beskows Torg 5, Uttran | 12,392 | 3 / 54 | – | small, far | 2027-04-07 | https://qasa.com/se/en/home/1532273 |
+
+2-room (no office, skipped): Tegelängsvägen 10 (1533386), Tegelängsvägen 28 (1533380), Sjöfrökens väg 15/4 (1533379, 1533377, 1533375, 1533374, 1533372), Trollsländevägen 12/5B (1533362, 1533354), Skäcklingevägen 20 (1533352, 1533350), Storvretsvägen 105/107 (1533349 is 3 rooms 12,833; 1533343, 1533341, 1533340), Klövjestigen 10 (1533342), Segersällsvägen 45 (1533324). All at https://qasa.com/se/en/home/<id>.
+
+**Updated pick:** Olshammarsgatan 61 (10,776, 3 rooms, balcony, water+heating included) beats Vintrosagatan 12 on price. Malmvägen 12 is the best value (4 rooms, 9,922) if its location checks out.
