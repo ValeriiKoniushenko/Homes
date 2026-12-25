@@ -47,3 +47,18 @@ Pick: **Vintrosagatan 12** – 2 min to metro (Hagsätra, green line to Gullmars
 | Harald Linds Väg 32 | Ljusterö | 12577 | 3 | 84 | https://qasa.com/se/en/home/1501808 |
 | Vallagränd 13 | Haninge | 9689 | 3 | 50 | https://qasa.com/se/en/home/1501766 |
 | Sparres väg 23 | Upplands-Bro | 9370 | 3 | 61 | https://qasa.com/se/en/home/1500871 |
+
+## Update 2026-12-25 (new run; listing IDs are now 15xxxxx–153xxxx, older ones above may be gone)
+Page now shows 285 homes; only the first ~100k chars were readable, ~25 listings seen. Mostly 2-room (no office) – skipped.
+
+| Rank | Address | Rent | Rooms / m² | Balcony | Dishwasher | Included | Available | Link |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Olshammarsgatan 61, Bandhagen/Hagsätra | 10,776 | 3 / 76 | yes | not listed | water, heat, cable TV | 2027-02-01, until further notice | https://qasa.com/se/en/home/1532627 |
+| 2 | Glanshammarsgatan 50, Bandhagen | 11,354 | 3 / 76 | yes | not listed | water, heat, cable TV | 2027-02-01, until further notice (kitchen to be replaced) | https://qasa.com/se/en/home/1532611 |
+| 3 | Malmvägen 12 (listed "Stockholm", likely NW suburb – verify location/commute) | 9,922 | 4 / 91 | yes | optional | heat only (water metered) | 2027-02-01, until further notice | https://qasa.com/se/en/home/1530895 |
+| 4 | Glanshammarsgatan 41, Bandhagen (7th fl.) | 12,198 | 3 / 81 | NO | not listed | water, heat, cable TV | 2027-03-01 | https://qasa.com/se/en/home/1532589 |
+| 5 | Hagsätra Torg 21, Bandhagen | 12,501 | 3 / 84 | yes | not listed | water, heat, cable TV | 2027-03-01 | https://qasa.com/se/en/home/1532602 |
+
+Best pick: **Olshammarsgatan 61** (cheapest 3-room in the commuting-friendly Hagsätra area, balcony). Malmvägen 12 is the best value (4 rooms, 91 m², 9.9k) but bus stops (lines 547/560) suggest north-west Stockholm – check the commute to Årstaängsvägen before applying.
+
+Seen, not opened (3+ rooms): Elsa Beskows Torg 5 Uttran 12,392 (3/54) /home/1532273; Bryggargatan 6B Nynäshamn 12,835 (4/88) /home/1533023 (far). 2-room listings seen: Botkyrka/Tumba/Skogås/Järfälla (e.g. /home/1533386, 1533380, 1533379, 1533377, 1533375, 1533374, 1533372, 1533362, 1533354, 1533352, 1533350, 1533343, 1533342, 1533341, 1533340, 1533324); 3-room Sjöfrökens väg 11 12,619 /home/1533381, Storvretsvägen 107 12,833 /home/1533349.
