@@ -47,3 +47,18 @@ Pick: **Vintrosagatan 12** – 2 min to metro (Hagsätra, green line to Gullmars
 | Harald Linds Väg 32 | Ljusterö | 12577 | 3 | 84 | https://qasa.com/se/en/home/1501808 |
 | Vallagränd 13 | Haninge | 9689 | 3 | 50 | https://qasa.com/se/en/home/1501766 |
 | Sparres väg 23 | Upplands-Bro | 9370 | 3 | 61 | https://qasa.com/se/en/home/1500871 |
+
+## Update 2026-12-27 (scheduled re-run)
+Qasa blocks scripted access (bot checkpoint); only ~18 of 285 homes were readable via page fetch. Commutes NOT verified (no route planner access) - treat as unknown.
+
+**Previous top picks are archived (no longer available):** Vintrosagatan 12 (1503167), Harpsundsvägen 12 (1503467).
+
+New 3-room candidates opened:
+| Address | Rent | Rooms / m² | Included | Dishwasher | Balcony | Notes | Link |
+|---|---|---|---|---|---|---|---|
+| Sjöfrökens väg 11, Botkyrka | 12,619 | 3 / 69 | heating | yes | patio only | listing mentions SEK 3,000 discount for 2027 - check whether 12,619 is before/after it; warm water & electricity extra; move in now | https://qasa.com/se/en/home/1533381 |
+| Storvretsvägen 107, Skogås | 12,833 | 3 / 66 | heating | yes | yes | 20% discount first 4 months; real rent likely ~16k if 12,833 is discounted - verify; move in now | https://qasa.com/se/en/home/1533349 |
+
+Other 2-room homes seen (new ids, not opened): Tegelängsvägen 10 (1533386, 10,423), Tegelängsvägen 28 (1533380, 10,190), Sjöfrökens väg 15 (1533379, 10,911), Sjöfrökens väg 4 (1533377/75/74/72, 10.5-12.4k), Trollsländevägen 12/5B Tumba (1533362/54), Skäcklingevägen 20 Tumba (1533352/50), Klövjestigen 10 Skogås (1533342, 9,800), Storvretsvägen 105/107 Skogås (1533340/43/41), Segersällsvägen 45 Järfälla (1533324).
+
+Current best: Sjöfrökens väg 11 (3 rooms, dishwasher, heating included) if the rent is confirmed <=13k and commute checks out; no verified winner.
