@@ -2,21 +2,25 @@
 
 Search: https://qasa.com/se/en/find-home?searchAreas=Stockholm_County~~se&minRoomCount=2&minSquareMeters=40&maxSquareMeters=110&maxRoomCount=5&minMonthlyCost=5000&maxMonthlyCost=13000&sharedHome=privateHome&contractTypes=firstHand&rules=pets
 
-Criteria: rent ≤13k all-in (ideal 11–12k), ≥3 rooms (bedroom + living + small office, extra room = bonus), ≤~70 min to Årstaängsvägen 21B.
+Criteria: rent ≤13k all-in (ideal 11–12k), ≥3 rooms (bedroom + living + small office; extra room = bonus), ≤~70 min to Årstaängsvägen 21B, "until further notice", pets OK. Nice: dishwasher, balcony.
 
-**Coverage caveat:** the page reports 289 homes but only the first ~34 were readable (infinite scroll / rate limiting). Re-run later to cover the rest. Commute times are estimates (not verified with a route planner).
+**Coverage:** run of 2026-12-28 read ~59 of 279 listings (Qasa blocks browsers; only WebFetch text, first ~140k chars). Re-run later for the rest. Commute times are estimates (green line Hagsätra → Gullmarsplan → Årsta, ~35–45 min), not route-planner verified. Qasa "rooms" counts living room, so 2 rooms = no office → excluded.
 
-## Top picks (opened in detail)
-| Rank | Address | Rent | Rooms / m² | Included | Not included | Available | Est. all-in | Link |
-|---|---|---|---|---|---|---|---|---|
-| 1 | Vintrosagatan 12, Bandhagen | 11,369 | 3 / 78 | water, heating, cable TV | electricity, internet | 2027-02-01 | ~12.2k | https://qasa.com/se/en/home/1503167 |
-| 2 | Harpsundsvägen 12, Bandhagen | 12,044 | 4 / 86 | water, heating, cable TV | electricity, internet | 2027-02-01 | ~12.9k (tight) | https://qasa.com/se/en/home/1503467 |
-| 3 | Hagsätra Torg 44 | 11,817 | 3 / 78 | water, heating, cable TV | electricity, internet | 2027-02-01 | ~12.7k | https://qasa.com/se/en/home/1503174 |
-| 4 | Forvägen 15, Fittja | 12,001 | 3 / 86 | water, heating | electricity, internet, TV | 2027-03-01 | ~12.9k | https://qasa.com/se/en/home/1500995 (being renovated) |
+## Run 2026-12-28 – top picks (opened in detail; all: until further notice, pets welcome, rent incl. water+heating+cable TV, excl. electricity/internet, dishwasher not mentioned)
+| Rank | Address | Rent | Rooms / m² | Balcony | Floor | Available | Link |
+|---|---|---|---|---|---|---|---|
+| 1 | Olshammarsgatan 61, Bandhagen (Hagsätra) | 10,776 | 3 / 76 | yes | n/a | 2027-02-01 | https://qasa.com/se/en/home/1532627 |
+| 2 | Glanshammarsgatan 50, Bandhagen | 11,354 | 3 / 76 | yes | 2 | 2027-02-01 | https://qasa.com/se/en/home/1532611 (kitchen to be replaced) |
+| 3 | Glanshammarsgatan 41, Bandhagen | 12,198 | 3 / 81 | NO | 7 | 2027-03-01 | https://qasa.com/se/en/home/1532589 |
+| 4 | Hagsätra Torg 21, Bandhagen | 12,501 | 3 / 84 | yes | 5 | 2027-03-01 | https://qasa.com/se/en/home/1532602 (storage room, 2 min to metro) |
 
-Pick: **Vintrosagatan 12** – 2 min to metro (Hagsätra, green line to Gullmarsplan, then short hop to Årsta), cheapest of the 3-room options, balcony, storage room. Harpsundsvägen 12 is the best if you want a real guest room and can stretch to ~13k.
+**Best: Olshammarsgatan 61** – cheapest 3-room, balcony, 76 m², no deposit needed (~11.5–12k with electricity/internet).
 
-## Other homes seen in list (not opened; mostly 2 rooms = no office)
+## Seen in list, not opened (run 2026-12-28)
+3+ rooms: Sjöfrökens väg 11 Botkyrka 12,619 / 3 / 69 (https://qasa.com/se/en/home/1533381); Storvretsvägen 107 Skogås 12,833 / 3 / 66 (https://qasa.com/se/en/home/1533349); Elsa Beskows Torg 5 Uttran 12,392 / 3 / 54 (https://qasa.com/se/en/home/1532273, small); Bryggargatan 6B Nynäshamn 12,835 / 4 / 88 (https://qasa.com/se/en/home/1533023, likely >70 min).
+2 rooms (rejected, no office): Skattegårdsvägen 53 (1535067), Tegelängsvägen 10/28 (1533386/1533380), Sjöfrökens väg 15/4 (1533379, 1533377, 1533375, 1533374, 1533372), Trollsländevägen 12/5B (1533362, 1533354), Skäcklingevägen 20 (1533352, 1533350), Storvretsvägen 105/107 & Klövjestigen 10 (1533343, 1533342, 1533341, 1533340), Segersällsvägen 41/45 (1533324, 1533320, 1533318, 1533317, 1533315, 1530920), Kungsängen (1533304, 1533302, 1533300), Vardövägen 53/57 (1533165, 1532617), Riddarvägen 6/12 (1532811, 1532612, 1530832), Rustningsgränd 2 (1532610), Kvarntorpsgränd 5 Bandhagen 8,826/62 m² (1532632), Uttran, Nynäshamn, Norrtälje, Sigtuna, Södertälje, Järfälla and others — all https://qasa.com/se/en/home/<ID>.
+
+## Earlier run (listings from IDs 15000xx–15034xx; may be gone — re-check before applying)
 | Address | Area | Rent | Rooms | m² | Link |
 |---|---|---|---|---|---|
 | Jaktfalksgatan 1 | Stockholm | 12348 | 2 | 47 | https://qasa.com/se/en/home/1503600 |
