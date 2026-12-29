@@ -1,5 +1,7 @@
 # Qasa search – Stockholm (checked homes)
 
+Latest run: see [2026-12-29-run.md](2026-12-29-run.md) – new best pick Olshammarsgatan 61, Bandhagen.
+
 Search: https://qasa.com/se/en/find-home?searchAreas=Stockholm_County~~se&minRoomCount=2&minSquareMeters=40&maxSquareMeters=110&maxRoomCount=5&minMonthlyCost=5000&maxMonthlyCost=13000&sharedHome=privateHome&contractTypes=firstHand&rules=pets
 
 Criteria: rent ≤13k all-in (ideal 11–12k), ≥3 rooms (bedroom + living + small office, extra room = bonus), ≤~70 min to Årstaängsvägen 21B.
