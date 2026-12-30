@@ -47,3 +47,21 @@ Pick: **Vintrosagatan 12** – 2 min to metro (Hagsätra, green line to Gullmars
 | Harald Linds Väg 32 | Ljusterö | 12577 | 3 | 84 | https://qasa.com/se/en/home/1501808 |
 | Vallagränd 13 | Haninge | 9689 | 3 | 50 | https://qasa.com/se/en/home/1501766 |
 | Sparres väg 23 | Upplands-Bro | 9370 | 3 | 61 | https://qasa.com/se/en/home/1500871 |
+
+## Update 2026-12-30 (new listings, ids 1530xxx–1536xxx)
+Page now shows 273 homes; ~59 readable via fetch (direct curl gets HTTP 429). Commute times still **not verified** with SL planner.
+
+| Rank | Address | Rent | Rooms / m² | Included | Available | Balcony / dishwasher | Link |
+|---|---|---|---|---|---|---|---|
+| 1 | Olshammarsgatan 61, Bandhagen (Hagsätra) | 10,776 | 3 / 76 | warm water, heating, cable TV | 2027-02-01 | balcony yes / DW not mentioned | https://qasa.com/se/en/home/1532627 |
+| 2 | Glanshammarsgatan 41, Bandhagen (7th fl) | 12,198 | 3 / 81 | warm water, heating, cable TV | 2027-03-01 | no balcony / DW not mentioned | https://qasa.com/se/en/home/1532589 |
+| 3 | Hagsätra Torg 21, Bandhagen (5th fl) | 12,501 | 3 / 84 | warm water, heating, cable TV, storage room | 2027-03-01 | balcony yes / DW not mentioned | https://qasa.com/se/en/home/1532602 |
+| 4 | Forvägen 11, Fittja | 13,000 | 3 / 80 | warm water, heating | 2027-01-15 | DW yes / balcony not mentioned | https://qasa.com/se/en/home/1536387 |
+
+All: until further notice, pets allowed, first-hand, electricity extra.
+
+**New best pick: Olshammarsgatan 61** – cheaper than Vintrosagatan 12 (10,776 vs 11,369), 3 rooms, balcony, ~2 min to metro, open-ended.
+Caveats: Hagsätra/Rågsved is on the police "utsatta" list and Fittja is "särskilt utsatta" – check that fits your area preference. Dishwasher unknown; commute unverified (green line via Gullmarsplan, likely ~35–45 min).
+
+### Other new listings seen (not opened)
+Mostly 2-room (no office) – skipped. 3-room ones worth a look later: Handkvarnsgränd 2 Järfälla (11,941, 3r/50m², https://qasa.com/se/en/home/1535878), Slånbärsvägen 2 Kungsängen (10,624, 3r/60, https://qasa.com/se/en/home/1535269, far), Elsa Beskows Torg 5 Uttran (12,392, 3r/54, https://qasa.com/se/en/home/1532273), Sjöfrökens väg 11 Botkyrka (12,619, 3r/69, https://qasa.com/se/en/home/1533381), Storvretsvägen 107 Skogås (12,833, 3r/66, https://qasa.com/se/en/home/1533349), Bryggargatan 6B Nynäshamn (12,835, 4r/88, https://qasa.com/se/en/home/1533023, far), Forvägen 3 (13,000, 3r/80, https://qasa.com/se/en/home/1536388).
