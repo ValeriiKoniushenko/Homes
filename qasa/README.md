@@ -47,3 +47,29 @@ Pick: **Vintrosagatan 12** – 2 min to metro (Hagsätra, green line to Gullmars
 | Harald Linds Väg 32 | Ljusterö | 12577 | 3 | 84 | https://qasa.com/se/en/home/1501808 |
 | Vallagränd 13 | Haninge | 9689 | 3 | 50 | https://qasa.com/se/en/home/1501766 |
 | Sparres väg 23 | Upplands-Bro | 9370 | 3 | 61 | https://qasa.com/se/en/home/1500871 |
+
+## Update 2026-12-31 (new scan, listing IDs now 153xxxx; earlier 150xxxx links are likely stale)
+
+Page now reports ~270 homes; this run read the full page text in chunks (all listings "Until further notice"). 3+ room homes found and opened:
+
+| Rank | Address | Rent | Rooms / m² | Balcony | Dishwasher | Available | Link |
+|---|---|---|---|---|---|---|---|
+| 1 | Olshammarsgatan 61, Bandhagen (Hagsätra) | 10,776 | 3 / 76 | yes | not mentioned | 2027-02-01 | https://qasa.se/se/en/home/1532627 |
+| 2 | Glanshammarsgatan 41, Bandhagen | 12,198 | 3 / 81 | no | not mentioned | 2027-03-01 | https://qasa.se/se/en/home/1532589 |
+| 3 | Hagsätra Torg 21, Bandhagen | 12,501 | 3 / 84 | yes | not mentioned | 2027-03-01 | https://qasa.se/se/en/home/1532602 |
+
+Pick: **Olshammarsgatan 61** – cheapest 3-room (under the 11k target), balcony, elevator. Water/heating/cable TV included; electricity and internet not. Commute (green line via Gullmarsplan towards Årsta) is an estimate, not verified. Area is Bandhagen/Hagsätra – check whether it fits your district preference.
+
+Other 3+ room homes seen, not opened (links https://qasa.se/se/en/home/<id>):
+| Address | Area | Rent | Rooms | m² | id |
+|---|---|---|---|---|---|
+| Forvägen 11 | Stockholm | 13,000 | 3 | 80 | 1536387 |
+| Forvägen 3 | Stockholm | 13,000 | 3 | 80 | 1536388 |
+| Handkvarnsgränd 2 | Järfälla | 11,941 | 3 | 50 | 1535878 |
+| Slånbärsvägen 2 | Kungsängen | 10,624 | 3 | 60 | 1535269 |
+| Bryggargatan 6B | Nynäshamn | 12,835 | 4 | 88 | 1533023 |
+| Elsa Beskows Torg 5 | Uttran | 12,392 | 3 | 54 | 1532273 |
+| Storvretsvägen 107 | Skogås | 12,833 | 3 | 66 | 1536946 / 1536918 |
+| Sjöfrökens väg 11 | Botkyrka | 12,619 | 3 | 69 | 1536877 |
+
+2-room homes (no office) seen but not individually recorded; see the search link. Part of the page text (first ~50k chars partly summarized) may have been missed.
