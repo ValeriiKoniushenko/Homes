@@ -47,3 +47,47 @@ Pick: **Vintrosagatan 12** – 2 min to metro (Hagsätra, green line to Gullmars
 | Harald Linds Väg 32 | Ljusterö | 12577 | 3 | 84 | https://qasa.com/se/en/home/1501808 |
 | Vallagränd 13 | Haninge | 9689 | 3 | 50 | https://qasa.com/se/en/home/1501766 |
 | Sparres väg 23 | Upplands-Bro | 9370 | 3 | 61 | https://qasa.com/se/en/home/1500871 |
+
+## Re-run 2027-01-01 (fresh listings; IDs changed since the first run)
+
+Page reports 269 homes; the text I could read covered ~58 of them (all 3+ room ones in that part opened below). Commute times are **not verified** (SL planner not reachable from this environment) – treat as rough estimates. Safety: Hagsätra/Rågsved and Fittja are on the police "utsatta" lists; Bandhagen is adjacent, so that is a flag given your wish to avoid such districts.
+
+### 3+ room homes opened in detail
+| Rank | Address | Rent | Rooms / m² | Included | Dishwasher | Balcony | Move-in | Link | Notes |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | Olshammarsgatan 61, Bandhagen | 10,776 | 3 / 76 | heating, warm water, cable TV | not mentioned | yes | 2027-02-01 | https://qasa.com/se/en/home/1532627 | cheapest 3-room close to city; ~est. 35-45 min via green line + Gullmarsplan; Hagsätra-area safety flag |
+| 2 | Glanshammarsgatan 41, Bandhagen | 12,198 | 3 / 81 | heating, warm water, cable TV | no info | no | 2027-03-01 | https://qasa.com/se/en/home/1532589 | 7th floor, lift, 2 min to metro |
+| 3 | Hagsätra Torg 21 | 12,501 | 3 / 84 | heating, warm water, cable TV | no info | yes | 2027-03-01 | https://qasa.com/se/en/home/1532602 | storage room; central Hagsätra (listed area) |
+| 4 | Forvägen 11, Stockholm | 13,000 | 3 / 80 | heating, warm water | yes | not mentioned | 2027-01-15 | https://qasa.com/se/en/home/1536387 | new-built, at the ceiling; Forvägen 3 identical: https://qasa.com/se/en/home/1536388 |
+| 5 | Slånbärsvägen 2, Kungsängen | 10,624 | 3 / 60 | heating only (water billed) | yes | yes (large) | 2027-03-01 | https://qasa.com/se/en/home/1535269 | parking 400/mo; far (commute likely >70 min); 2-room sibling 9,602: https://qasa.com/se/en/home/1535272 |
+| 6 | Bryggargatan 6B, Nynäshamn | 12,835 | 4 / 88 | heating | yes | not mentioned | 2027-04-01 | https://qasa.com/se/en/home/1533023 | extra room, but far south; pendeltåg commute probably ~60-75 min |
+
+Not opened: Handkvarnsgränd 2 Järfälla (3/50, 11,941) https://qasa.com/se/en/home/1535878 ; Elsa Beskows Torg 5 Uttran (3/54, 12,392) https://qasa.com/se/en/home/1532273
+
+**Current pick: Olshammarsgatan 61** (10,776 + electricity/internet ≈ 11.5k all-in, balcony, 3 rooms = bedroom + living + office). Caveat: Hagsätra-area safety; if you want to avoid that, Forvägen 11 (dishwasher, new build, 13k) is the alternative.
+
+### 2-room homes seen (no dedicated office room; not opened)
+| Address | Area | Rent | Rooms | m² | Link |
+|---|---|---|---|---|---|
+| Ribby Allé 134C | Stockholm | 12059 | 2 | 59 | https://qasa.com/se/en/home/1536551 |
+| Enköpingsvägen 21D | Järfälla | 12912 | 2 | 52 | https://qasa.com/se/en/home/1535936 |
+| Ålgrytevägen 118 | Skärholmen | 10836 | 2 | 44 | https://qasa.com/se/en/home/1535711 |
+| Ålgrytevägen 118 | Skärholmen | 10836 | 2 | 44 | https://qasa.com/se/en/home/1535702 |
+| Slånbärsvägen 2 | Kungsängen | 9602 | 2 | 54 | https://qasa.com/se/en/home/1535272 |
+| Vardövägen 53 | Stockholm | 12954 | 2 | 45 | https://qasa.com/se/en/home/1533165 |
+| Sandstuguvägen 12B | Uttran | 11716 | 2 | 51 | https://qasa.com/se/en/home/1532888 |
+| Malstensgränd 3 | Järfälla | 10734 | 2 | 43 | https://qasa.com/se/en/home/1532856 |
+| Riddarvägen 12 | Stockholm | 11579 | 2 | 53 | https://qasa.com/se/en/home/1532811 |
+| Riddarvägen 12 | Stockholm | 11579 | 2 | 53 | https://qasa.com/se/en/home/1532612 |
+| Kvarntorpsgränd 5 | Bandhagen | 8826 | 2 | 62 | https://qasa.com/se/en/home/1532632 |
+| Vardövägen 57 | Stockholm | 9455 | 2 | 58 | https://qasa.com/se/en/home/1532617 |
+| Rustningsgränd 2 | Stockholm | 11696 | 2 | 53 | https://qasa.com/se/en/home/1532610 |
+| Elsa Beskows Torg 3 | Uttran | 11245 | 2 | 47 | https://qasa.com/se/en/home/1532271 |
+| Centrumvägen 8F | Nykvarn | 11129 | 2 | 49 | https://qasa.com/se/en/home/1532146 |
+| Tant Gröns Väg 5 | Uttran | 10407 | 2 | 43 | https://qasa.com/se/en/home/1530965 |
+| Elsa Beskows Torg 5 | Uttran | 11718 | 2 | 52 | https://qasa.com/se/en/home/1530892 |
+| Forvägen 3 | Stockholm | 13000 | 3 | 80 | https://qasa.com/se/en/home/1536388 |
+| Storvretsvägen 107 | Skogås | 12833 | 3 | 66 | https://qasa.com/se/en/home/1536946 |
+| Sjöfrökens väg 11 | Botkyrka | 12619 | 3 | 69 | https://qasa.com/se/en/home/1536877 |
+
+(Further Skogås/Botkyrka/Tumba/Kungsängen/Järfälla 2-room listings 1536936…1536659 and Nynäshamn/Norrtälje/Sigtuna cheap 2-rooms were also seen; all far or without office room.)
