@@ -1,0 +1,2049 @@
+[
+ {
+  "id": "1536946",
+  "description": "Lediga förstahandskontrakt i Skogås!\n\nUpptäck moderna och ljusa bostäder i Skogås! Här erbjuds välplanerade lägenheter i unika bostadskvarter med omsorgsfullt utformade trähus som miljöcertifieras enligt Miljöbyggnad Silver.\n\nLägenheterna finns i storlekar från 1 till 3 rum och kök, cirka 28–66 kvm, och de flesta har balkong.\n\nKöken är utformade i tidlös skandinavisk stil med slitstarka bänkskivor i laminat. Badrummen har stilrena materialval med kakel i vitt och grått, kommod, spegelskåp och dusch med glasavskiljare.\n\nKommunikationer och närområde\n\nHär bor du med närhet till både natur, service och goda kommunikationer. Skogås pendeltågsstation erbjuder smidiga förbindelser till Stockholm city på cirka 20 minuter. Det finns även goda bussförbindelser och möjlighet att nå tunnelbanan i Farsta centrum.\n\n5 minuter till Skogås centrum\n20 minuter till Stockholm city med pendeltåg\n20 minuter till Stockholm city med bil, beroende på trafik\n\nHyresinformation\nDen publicerade hyran är rabatterad med 20 % och gäller under de fyra första månaderna från inflyttningsdatumet. Därefter återgår hyran till ordinarie bashyra.",
+  "rent": 12833,
+  "roomCount": 3.0,
+  "squareMeters": 66,
+  "floor": -1,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "parking"
+   },
+   {
+    "type": "garage"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": null,
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.2140529,
+   "longitude": 18.1532771,
+   "locality": "Skogås",
+   "route": "Storvretsvägen",
+   "streetNumber": "107"
+  }
+ },
+ {
+  "id": "1536918",
+  "description": "Lediga förstahandskontrakt i Skogås!\nUpptäck moderna och ljusa bostäder i Skogås! Här erbjuds välplanerade lägenheter i unika bostadskvarter med omsorgsfullt utformade trähus som miljöcertifieras enligt Miljöbyggnad Silver.\nLägenheterna finns i storlekar från 1 till 3 rum och kök, cirka 28–66 kvm, och de flesta har balkong.\nKöken är utformade i tidlös skandinavisk stil med slitstarka bänkskivor i laminat. Badrummen har stilrena materialval med kakel i vitt och grått, kommod, spegelskåp och dusch med glasavskiljare.\nKommunikationer och närområde\nHär bor du med närhet till både natur, service och goda kommunikationer. Skogås pendeltågsstation erbjuder smidiga förbindelser till Stockholm city på cirka 20 minuter. Det finns även goda bussförbindelser och möjlighet att nå tunnelbanan i Farsta centrum.\n5 minuter till Skogås centrum\n20 minuter till Stockholm city med pendeltåg\n20 minuter till Stockholm city med bil, beroende på trafik\nHyresinformation\nDen publicerade hyran är rabatterad med 20 % och gäller under de fyra första månaderna från inflyttningsdatumet. Därefter återgår hyran till ordinarie bashyra.\n\n",
+  "rent": 12833,
+  "roomCount": 3.0,
+  "squareMeters": 66,
+  "floor": 2,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "garage"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": null,
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.2140529,
+   "longitude": 18.1532771,
+   "locality": "Skogås",
+   "route": "Storvretsvägen",
+   "streetNumber": "107"
+  }
+ },
+ {
+  "id": "1536877",
+  "description": "I Slagsta Strand finns nu inflyttningsklara hyresrätter i storlekarna 1–4 RoK. Lägenheterna förmedlas här via HomeQ.\n\nBostäderna är väldesignade och genomtänkta in i minsta kvadrat. De allra flesta har balkong, med eller utan sjöutsikt, eller egen uteplats mot gården. Den höga standarden går igen från rum till rum. Hallen har klinkers och resten av lägenheten genomgående ekparkett.\n\nKöket från Marbodal har kaklat stänkskydd, diskmaskin, inbyggd mikrovågsugn, glaskeramikhäll och varmluftsugn samt är utrustat med vitvaror från Siemens och Bosch. Badrummet är helkaklat med duschväggar i glas, handdukstork samt tvättmaskin och torktumlare (alternativt kombimaskin).\n\nOBS! Publicerad hyra är rabatterad med 3 000 kr under perioden 2027-01-01–2027-12-31.",
+  "rent": 12619,
+  "roomCount": 3.0,
+  "squareMeters": 69,
+  "floor": 0,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "patio"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "parking"
+   },
+   {
+    "type": "garage"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": null,
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.2573523,
+   "longitude": 17.8556035,
+   "locality": "Botkyrka",
+   "route": "Sjöfrökens väg",
+   "streetNumber": "11"
+  }
+ },
+ {
+  "id": "1536387",
+  "description": "Välkommen till Forvägen!\n\nNyproducerad lägenhet!\nOBS! Snabbt tillträde!\n\nHYRAN\nKostnad för hushållsel tillkommer. Varmvatten ingår i hyran.\n\nOMRÅDET\nI Fittja finns livsmedelsaffärer, restauranger, butiker och en livlig torghandel. Här är förutsättningarna för olika idrottsaktiviteter väldigt goda och det finns flera förskolor och skolor samt upplysta gång- och cykelvägar. Med tunnelbanan bara ett stenkast från fastigheten åker man till centrala Stockholm på drygt 30 minuter.\n\nPARKERING\nFör att göra en intresseanmälan eller teckna avtal på en ledig parkeringsplats behöver du ha ett konto på Mina sidor. Du hittar alla våra lediga parkeringsplatser på vår hemsida.",
+  "rent": 13000,
+  "roomCount": 3.0,
+  "squareMeters": 80,
+  "floor": 0,
+  "traits": [
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   },
+   {
+    "type": "parking"
+   },
+   {
+    "type": "garage"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-01-15T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.2494696,
+   "longitude": 17.8601905,
+   "locality": "Stockholm",
+   "route": "Forvägen",
+   "streetNumber": "11"
+  }
+ },
+ {
+  "id": "1536388",
+  "description": "Välkommen till Forvägen!\n\nNyproducerad lägenhet!\nOBS! Snabbt tillträde!\n\nHYRAN\nKostnad för hushållsel tillkommer. Varmvatten ingår i hyran.\n\nOMRÅDET\nI Fittja finns livsmedelsaffärer, restauranger, butiker och en livlig torghandel. Här är förutsättningarna för olika idrottsaktiviteter väldigt goda och det finns flera förskolor och skolor samt upplysta gång- och cykelvägar. Med tunnelbanan bara ett stenkast från fastigheten åker man till centrala Stockholm på drygt 30 minuter.\n\nPARKERING\nFör att göra en intresseanmälan eller teckna avtal på en ledig parkeringsplats behöver du ha ett konto på Mina sidor. Du hittar alla våra lediga parkeringsplatser på vår hemsida.",
+  "rent": 13000,
+  "roomCount": 3.0,
+  "squareMeters": 80,
+  "floor": 0,
+  "traits": [
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   },
+   {
+    "type": "parking"
+   },
+   {
+    "type": "garage"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-01-15T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.2497149,
+   "longitude": 17.8618306,
+   "locality": "Stockholm",
+   "route": "Forvägen",
+   "streetNumber": "3"
+  }
+ },
+ {
+  "id": "1535878",
+  "description": "**Bo nytt och ljust i Söderdalen**\n\nVälkommen till Kvarter 8 i Söderdalen i Jakobsberg, ett av Järfällas mest eftertraktade och nybyggda områden. Här bor du i en växande stadsdel där modern arkitektur möter grönskande miljöer och ett avslappnat vardagsliv. Området är lugnt, tryggt och familjevänligt, med närhet till både natur och stadens puls. På innergården finns sittplatser och lekplatser för barnen.\n\nMed bara några minuters promenad når du Jakobsbergs centrum, med många butiker, caféer, restauranger, gym och annan service. Pendeltåg och bussar finns nära, och du tar dig in till Stockholm City på ca 20 minuter. För dig som älskar natur och rörelse finns grönområden, motionsspår och parker precis runt hörnet.\n\n**Lägenheterna**  \nFastigheten har 218 lägenheter och byggdes 2023–2024. Köken har vita luckor och rostfria detaljer, och de är utrustade med induktionshäll, separat varmluftsugn, mikrovågsugn och diskmaskin från Electrolux. Lägenheter under 35 kvm har i stället en kompaktugn och ingen separat mikro. Väggar och tak är vita. Badrummen är helkaklade i moderna grå och vita toner. Varje lägenhet har egen tvättmaskin och torktumlare. I fastigheten finns även en gemensam tvättstuga med toalett i anslutning. \n\n**Förvaring**  \nDe större lägenheterna har ett eget förråd. 1 rok har förrådet inne i lägenheten. Det finns cykelrum med cykelställ där du kan låsa fast cykeln och cykelparkering på gården. Fastigheten har två miljörum.\n\n**Parkering**  \nDet finns 79 parkeringsplatser i garaget, varav 10 med laddplats. Parkeringsavtal tecknas via Sverige Parkering, och intresseanmälan görs via kölista. Det finns även 7 bilpoolsplatser i garaget.\n\n**Hyra och kostnader**  \nKallvatten, värme och Telia-paketet ingår i hyran. Varmvatten och hushållsel debiteras efter individuell mätning (IMD) och faktureras i efterhand. Du behöver inte teckna något eget elavtal. Bredband via Bredband2 ingår i hyran.\n\nBilderna i annonsen är exempelbilder och avvikelser kan förekomma. Fysisk visning erbjuds inte. Vi skickar bilder eller film från lägenheten till de sökande med längst kötid.\n\nSveaviken PM tillämpar bakgrundskontroll vid uthyrning.",
+  "rent": 11941,
+  "roomCount": 3.0,
+  "squareMeters": 50,
+  "floor": -1,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "patio"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "garage"
+   },
+   {
+    "type": "internet_included"
+   },
+   {
+    "type": "television_included"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-04-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.415322,
+   "longitude": 17.83238,
+   "locality": "Järfälla",
+   "route": "Handkvarnsgränd",
+   "streetNumber": "2"
+  }
+ },
+ {
+  "id": "1535269",
+  "description": "Välkomna till våra lägenheter på Slånbärsvägen 2 i Kungsängen. Här erbjuds välplanerade lägenheter i ett trivsamt och lugnt område med närhet till Lillsjön, grönområden och barnomsorg. Mataffär finns på gångavstånd och handelsplats Brunna park finns på 1,5km bort. Bussen stannar i närheten av husen. I huset på Slånbärsvägen 2 erbjuds tillgång till källarförråd, tvättstuga, cykelrum och barnvagnsrum. Utvändigt finns även cykelställ och gräsytor. I anslutning till byggnaderna finns parkeringsplatser som tecknas med separat avtal. Kostnaden är för närvarande 400kr/månad. Lägenheterna har ekparkettgolv och vitmålade väggar. Vita köksluckor och vitt kakel ovan arbetsytorna i köket. I köket finns även kyl, frys, spis, ugn och diskmaskin. Badrummet är helkaklat och förberett för tvättmaskin. Stora fönster släpper in gott om dagsljus till rummen och balkongen är rymlig. Vissa lägenheter har inglasad balkong och då tillkommer en avgift för detta varje månad. Debitering för varmvatten tillkommer efter förbrukning, samt Telia fiber bredbandtelefoni/bas- paket som tillkommer på hyrasavin med 250 kr/mån. Hyresgästen ordnar själv med ett elavtal. Notera att bilderna i annonsen är exempelbilder och att avvikelser kan förekomma. Fysisk visning kommer inte att erbjudas. Vi kommer att skicka en film/bilder till de sökande med längst kötid på lägenheten. Observera att bilderna i annonsen är exempelbilder. Sveaviken PM tillämpar bakgrundskontroll vid uthyrning. Hyran är baserad på 2026 års framförhandlade nivå. Om tillträdesdagen infaller på en helgdag så sker tillträdet den första vardagen efter.",
+  "rent": 10624,
+  "roomCount": 3.0,
+  "squareMeters": 60,
+  "floor": 3,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "parking"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-03-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.4846293,
+   "longitude": 17.7286775,
+   "locality": "Kungsängen",
+   "route": "Slånbärsvägen",
+   "streetNumber": "2"
+  }
+ },
+ {
+  "id": "1533023",
+  "description": "Välkommen till Bryggargatan 6B!\n\nPå Bryggargatan ligger fastigheten Telegrafen 9 bestående av tre huskroppar samt en lummig trädgård. \n\nHusen färdigställdes 2023 och lägenheterna har en modern karaktär med ljusa, harmoniska färger och noggrant utvalda material samt ytskikt. \nStorlekarna på lägenheter varierar mellan 35 kvm upp till 89 kvm och alla lägenheter är utrustade med diskmaskin. \nHusets exteriör består av en vacker träfasad som gifter sig väl med omgivningens tallskog och naturstigar. \n\nHär bor du med gott om naturliv samt service runt knuten. Det stora lokala köpcentrumet Sjötelegrafen når du på endast 5-10 minuters gång. Med ett stort serviceutbud finner du ett brett urval av matbutiker, apotek, restauranger samt gym. Från Nynäshamn är det goda kommunikationer in till centrala Stockholm med pendeltåget som tar cirka 55 minuter.",
+  "rent": 12835,
+  "roomCount": 4.0,
+  "squareMeters": 88,
+  "floor": 2,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "kitchenette"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "parking"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-04-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 58.9179707,
+   "longitude": 17.9544421,
+   "locality": "Nynäshamn",
+   "route": "Bryggargatan",
+   "streetNumber": "6B"
+  }
+ },
+ {
+  "id": "1532627",
+  "description": "Hagsätra är en stadsdel i södra Stockholm som ligger i stadsdelsområdet Enskede-Årsta-Vantör, nära Bandhagen och Rågsved. Hagsätra tillhör Stockholms kommun och har en charmig mix av bostadsområden, gröna ytor och närhet till service. \n\n3 rum och kök med balkong på BV.\n\nTvättstugan ligger  i en annan fastighet.",
+  "rent": 10776,
+  "roomCount": 3.0,
+  "squareMeters": 76,
+  "floor": 0,
+  "traits": [
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "smoker"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "television_included"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-02-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.2593128,
+   "longitude": 18.0137248,
+   "locality": "Bandhagen",
+   "route": "Olshammarsgatan",
+   "streetNumber": "61"
+  }
+ },
+ {
+  "id": "1532602",
+  "description": "3 rum och kök med balkong med ca 2 minuters promenad till tunnelbanan.\n\nTvättstuga finns i fastigheten och ett extra förråd ingår.",
+  "rent": 12501,
+  "roomCount": 3.0,
+  "squareMeters": 84,
+  "floor": 5,
+  "traits": [
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "smoker"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "television_included"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   },
+   {
+    "type": "garage"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-03-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.2622582,
+   "longitude": 18.0157556,
+   "locality": "Bandhagen",
+   "route": "Hagsätra Torg",
+   "streetNumber": "21"
+  }
+ },
+ {
+  "id": "1532589",
+  "description": "Hagsätra är en stadsdel i södra Stockholm som ligger i stadsdelsområdet Enskede-Årsta-Vantör, nära Bandhagen och Rågsved. Hagsätra tillhör Stockholms kommun och har en charmig mix av bostadsområden, gröna ytor och närhet till service. \n\n3 rum och kök  med ca två minuters promenad till tunnelbanan.\nDenna lägenhet saknar balkong.\n\nTvättstuga finns i fastigheten och det är förberett för egen tvättmaskin i badrummet.",
+  "rent": 12198,
+  "roomCount": 3.0,
+  "squareMeters": 81,
+  "floor": 7,
+  "traits": [
+   {
+    "type": "shower"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "smoker"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "television_included"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-03-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.2634725,
+   "longitude": 18.0127994,
+   "locality": "Bandhagen",
+   "route": "Glanshammarsgatan",
+   "streetNumber": "41"
+  }
+ },
+ {
+  "id": "1532273",
+  "description": "Bostaden har genomgående vitmålade väggar och parkettgolv. \n\nKöket har vita luckor, ljust kakel och laminatbänkskiva.\n\nBadrummet är helkaklat och är utrustat med handdukstork, tvättmaskin och torktumlare. \n\nLägenheten har ett separat lägenhetsförråd i fastigheten.\n\nKostnad för hushållsel och bredband tillkommer.  Basutbud TV ingår i hyran.\n\nFastigheten och miljön runt om är rökfri.  Hyresgäster och besökare får inte röka i lägenheten, nära entréer eller på balkongen/uteplatsen.\n\nDet finns parkeringsplatser utomhus och i garage.  Vi har kö på samtliga platser.\n\nAvvikelser kan förekomma i planritningen.\n",
+  "rent": 12392,
+  "roomCount": 3.0,
+  "squareMeters": 54,
+  "floor": 5,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "television_included"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   },
+   {
+    "type": "parking"
+   },
+   {
+    "type": "garage"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-04-07T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.2021627,
+   "longitude": 17.8037486,
+   "locality": "Uttran",
+   "route": "Elsa Beskows Torg",
+   "streetNumber": "5"
+  }
+ },
+ {
+  "id": "1530098",
+  "description": "Nyproducerat och smidigt boende i Brogård – 1–4 rok på Sparres väg\n\nVälkommen till Sparres väg 7–15 i Upplands-Bro! Här hittar du moderna hyreslägenheter från 2022, med allt du behöver för ett bekvämt vardagsliv. Området har 112 lägenheter, från smarta ettor till rymliga fyror. Här finns något för både dig som bor själv och för hela familjen.\n\nDärför kommer du att trivas här\n\nNyproducerat från 2022. Fräscht, modernt och energismart från start.\nDiskmaskin och kombimaskin i lägenheten.\nFörråd i lägenheten. Ditt förråd finns inne i bostaden, så du slipper gå ner i källaren.\nDu betalar för det du använder. Värme och varmvatten debiteras efter förbrukning.\nSnabbt bredband. Telia öppen fiber, och du väljer själv leverantör.\nParkering. 53 parkeringsplatser finns att hyra för 649 kr per månad.\nSmidigt för barnvagn och cykel. Varje hus har ett låst förråd i entréplan för barnvagnar och rullstolar. Cykeln parkerar du utomhus, på öppna platser eller under tak.\nAllt nära hemmet. Gemensam tvättstuga mellan Sparres väg 7 och 9, och tre miljörum för enkel sophantering.\n\nBra att veta\n\nDu tecknar eget elavtal för lägenheten.\nBredband beställer du via bredbandswebben.se eller direkt hos den leverantör du väljer.\nDet finns inga garageplatser.",
+  "rent": 10125,
+  "roomCount": 3.0,
+  "squareMeters": 61,
+  "floor": 2,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "parking"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": null,
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.502452,
+   "longitude": 17.6163822,
+   "locality": "Bro",
+   "route": "Sparres väg",
+   "streetNumber": "13"
+  }
+ },
+ {
+  "id": "1529176",
+  "description": "Välkommen till denna fina 3-rumslägenhet om ca 47 kvm belägen på femte våningen. Här i populära Barkarbystaden i Järfälla bor du granne med allt som förenklar och förgyller vardagen - natur, kommunikationer, förskola, skola, gym, shopping, restauranger, caféer och parker. På ett härligt läge intill Bällstaån erbjuder Brokvarteret 409 hyresrätter bestående av 1–4 rok mellan ca 28–90 kvm stora. Här finns även ett garage med 78 bilplatser. Barkarby växer så det knakar och är nu en av Stockholms nya knutpunkter.   \n  \nLägenheterna är välplanerade med öppen planlösning mellan kök och vardagsrum samt goda förvaringslösningar. Lägenheterna håller hög standard med genomgående ekparkett, ljusa väggar och helkaklade badrum med tvättmaskin/torktumlare eller kombimaskin. Köken har vita köksluckor med takanslutning, stänkskydd av kakel och rostfria vitvaror.   \n  \nAllt samlat i Sveavikens boendeapp  \nFör att göra vardagen enklare får du som boende hos oss tillgång till Sveavikens boendeapp där du kan hantera serviceanmälningar, ta emot viktig information, betala avier samt få tillgång till dokumentation, guider, lokala erbjudanden och ett socialt community. Kort sagt – allt som rör ditt boende samlat på ett och samma ställe.   \n  \nTillägg och bredband/TV-utbud  \nUtöver hyran tillkommer individuell debitering för varm- och kallvatten baserat på faktisk förbrukning och tillkommer på din hyresavi. Elavtal tecknas av hyresgäst hos valfri leverantör. Fastigheten är ansluten till Telias nät. Vi erbjuder i detta boende ett förmånligt kollektivt bredband samt TV och Streaming Start via Telia för endast 349 kr/månad utöver hyran. I hyran ingår uppvärmning.    \n  \nVisning  \nFör att du ska kunna bilda dig en tydlig uppfattning om ditt framtida hem erbjuder vi digital visning med bilder och film från lägenheten höra av dig till oss så berättar vi mer. Alla bilder är exempelbilder och avvikelser kan förekomma.  \n  \nExtra förmån  \nDen annonserade hyran inkluderar en hyresrabatt om 10 %, vilken gäller under de första 12 månaderna från avtalsstart. Ordinarie hyra uppgår till 13 771,58 kr/månad.    \n  \nParkering  \nI fastigheten finns ett garage med 78 bilplatser både med och utan laddstolpe.    \n  \nÖvrigt  \nHyran är fastställd enligt 2026-års hyresnivå och har förhandlats tillsammans med Hyresgästföreningen. Hyresförhandling pågår i nuläget tillsammans med Hyresgästföreningen för 2027-års hyresnivå.    \n  \nSveaviken PM tillämpar bakgrundskontroll vid uthyrning.    \n  \nOm tillträdesdagen infaller på en helgdag så sker tillträdet den första vardagen efter.",
+  "rent": 12394,
+  "roomCount": 3.0,
+  "squareMeters": 47,
+  "floor": 5,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "garage"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-03-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.4088528,
+   "longitude": 17.8633362,
+   "locality": "Järfälla",
+   "route": "Veddestabron",
+   "streetNumber": "8A"
+  }
+ },
+ {
+  "id": "1528916",
+  "description": "Välkommen till en trivsam trea på Björnövägen i Södertälje, renoverad 2024. Här möts kök och vardagsrum i ett öppet, socialt rum där du kan laga mat, äta och umgås på samma yta. \nUtöver vardagsrummet finns två separata rum, som passar bra som sovrum, barnrum eller arbetsrum.",
+  "rent": 10100,
+  "roomCount": 3.0,
+  "squareMeters": 49,
+  "floor": 1,
+  "traits": [
+   {
+    "type": "shower"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "parking"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-03-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.1774701,
+   "longitude": 17.6087275,
+   "locality": "Södertälje ",
+   "route": "Björnövägen",
+   "streetNumber": "2"
+  }
+ },
+ {
+  "id": "1528904",
+  "description": "5 Rum och Kök\nInglasad balkong\nLägenheten är ej renoverad och uthyres i befintligt skick.",
+  "rent": 10117,
+  "roomCount": 5.0,
+  "squareMeters": 103,
+  "floor": 0,
+  "traits": [
+   {
+    "type": "bathtub"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "patio"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "television_included"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   },
+   {
+    "type": "parking"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": null,
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.2023213,
+   "longitude": 17.5833562,
+   "locality": "Södertälje",
+   "route": "Hyggesvägen",
+   "streetNumber": "9"
+  }
+ },
+ {
+  "id": "1528668",
+  "description": "Välkommen till denna fina 3-rumslägenhet om ca 47 kvm belägen på andra våningen. Här i populära Barkarbystaden i Järfälla bor du granne med allt som förenklar och förgyller vardagen - natur, kommunikationer, förskola, skola, gym, shopping, restauranger, caféer och parker. På ett härligt läge intill Bällstaån erbjuder Brokvarteret 409 hyresrätter bestående av 1–4 rok mellan ca 28–90 kvm stora. Här finns även ett garage med 78 bilplatser. Barkarby växer så det knakar och är nu en av Stockholms nya knutpunkter.  \n\nLägenheterna är välplanerade med öppen planlösning mellan kök och vardagsrum samt goda förvaringslösningar. Lägenheterna håller hög standard med genomgående ekparkett, ljusa väggar och helkaklade badrum med tvättmaskin/torktumlare eller kombimaskin. Köken har vita köksluckor med takanslutning, stänkskydd av kakel och rostfria vitvaror.  \n\nAllt samlat i Sveavikens boendeapp  \nFör att göra vardagen enklare får du som boende hos oss tillgång till Sveavikens boendeapp där du kan hantera serviceanmälningar, ta emot viktig information, betala avier samt få tillgång till dokumentation, guider, lokala erbjudanden och ett socialt community. Kort sagt – allt som rör ditt boende samlat på ett och samma ställe.  \n\nTillägg och bredband/TV-utbud  \nUtöver hyran tillkommer individuell debitering för varm- och kallvatten baserat på faktisk förbrukning och tillkommer på din hyresavi. Elavtal tecknas av hyresgäst hos valfri leverantör. Fastigheten är ansluten till Telias nät. Vi erbjuder i detta boende ett förmånligt kollektivt bredband samt TV och Streaming Start via Telia för endast 349 kr/månad utöver hyran. I hyran ingår uppvärmning.  \n\nVisning  \nFör att du ska kunna bilda dig en tydlig uppfattning om ditt framtida hem erbjuder vi digital visning med bilder och film från lägenheten höra av dig till oss så berättar vi mer. Alla bilder är exempelbilder och avvikelser kan förekomma.  \n\nExtra förmån   \nDen annonserade hyran inkluderar en hyresrabatt om 10 %, vilken gäller under de första 12 månaderna från avtalsstart. Ordinarie hyra uppgår till 13 752,06 kr/månad.  \n\nParkering  \nI fastigheten finns ett garage med 78 bilplatser både med och utan laddstolpe.  \n\nÖvrigt  \nHyran är fastställd enligt 2026-års hyresnivå och har förhandlats tillsammans med Hyresgästföreningen. Hyresförhandling pågår i nuläget tillsammans med Hyresgästföreningen för 2027-års hyresnivå.  \n\nSveaviken PM tillämpar bakgrundskontroll vid uthyrning.   \n\nOm tillträdesdagen infaller på en helgdag så sker tillträdet den första vardagen efter.",
+  "rent": 12377,
+  "roomCount": 3.0,
+  "squareMeters": 47,
+  "floor": 2,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "garage"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-03-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.409477,
+   "longitude": 17.8623733,
+   "locality": "Järfälla",
+   "route": "Landågatan",
+   "streetNumber": "5C"
+  }
+ },
+ {
+  "id": "1526485",
+  "description": "Hagsätra är en stadsdel i södra Stockholm som ligger i stadsdelsområdet Enskede-Årsta-Vantör, nära Bandhagen och Rågsved. Hagsätra tillhör Stockholms kommun och har en charmig mix av bostadsområden, gröna ytor och närhet till service. \n\n3 rum och kök i Hagsätra Centrum med ca två minuters promenad till tunnelbanan.\nDenna lägenhet saknar balkong.\n\nTvättstuga finns i fastigheten och det är förberett för egen tvättmaskin i badrummet.",
+  "rent": 12569,
+  "roomCount": 3.0,
+  "squareMeters": 78,
+  "floor": 4,
+  "traits": [
+   {
+    "type": "shower"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "smoker"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "television_included"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   },
+   {
+    "type": "garage"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-03-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.2626211,
+   "longitude": 18.0140559,
+   "locality": "Bandhagen",
+   "route": "Hagsätra Torg",
+   "streetNumber": "10"
+  }
+ },
+ {
+  "id": "1525286",
+  "description": "Välkommen till denna fina 3-rumslägenhet om ca 47 kvm belägen på fjärde våningen. Här i populära Barkarbystaden i Järfälla bor du granne med allt som förenklar och förgyller vardagen - natur, kommunikationer, förskola, skola, gym, shopping, restauranger, caféer och parker. På ett härligt läge intill Bällstaån erbjuder Brokvarteret 409 hyresrätter bestående av 1–4 rok mellan ca 28–90 kvm stora. Här finns även ett garage med 78 bilplatser. Barkarby växer så det knakar och är nu en av Stockholms nya knutpunkter.  \n\nLägenheterna är välplanerade med öppen planlösning mellan kök och vardagsrum samt goda förvaringslösningar. Lägenheterna håller hög standard med genomgående ekparkett, ljusa väggar och helkaklade badrum med tvättmaskin/torktumlare eller kombimaskin. Köken har vita köksluckor med takanslutning, stänkskydd av kakel och rostfria vitvaror.\n\nAllt samlat i Sveavikens boendeapp  \nFör att göra vardagen enklare får du som boende hos oss tillgång till Sveavikens boendeapp där du kan hantera serviceanmälningar, ta emot viktig information, betala avier samt få tillgång till dokumentation, guider, lokala erbjudanden och ett socialt community. Kort sagt – allt som rör ditt boende samlat på ett och samma ställe.  \n\nTillägg och bredband/TV-utbud  \nUtöver hyran tillkommer individuell debitering för varm- och kallvatten baserat på faktisk förbrukning och tillkommer på din hyresavi. Elavtal tecknas av hyresgäst hos valfri leverantör. Fastigheten är ansluten till Telias nät. Vi erbjuder i detta boende ett förmånligt kollektivt bredband samt TV och Streaming Start via Telia för endast 349 kr/månad utöver hyran. I hyran ingår uppvärmning.  \n\nVisning  \nFör att du ska kunna bilda dig en tydlig uppfattning om ditt framtida hem erbjuder vi digital visning med bilder och film från lägenheten höra av dig till oss så berättar vi mer. Den filmade 3d-visning är en annan referenslägenhet. Själva utformningen i den filmade referenslägenheten kan skilja sig från den specifika lägenhet. Alla bilder är exempelbilder och avvikelser kan förekomma.  \n\nExtra förmån \n\nDen annonserade hyran inkluderar en hyresrabatt om 10 %, vilken gäller under de första 12 månaderna från avtalsstart. Ordinarie hyra uppgår till 13 734kr/månad.  \n\nParkering  \nI fastigheten finns ett garage med 78 bilplatser både med och utan laddstolpe.  \n\nÖvrigt  \nHyran är fastställd enligt 2026-års hyresnivå och har förhandlats tillsammans med Hyresgästföreningen. Hyresförhandling pågår i nuläget tillsammans med Hyresgästföreningen för 2027-års hyresnivå.  \n\nSveaviken PM tillämpar bakgrundskontroll vid uthyrning.   \n\nOm tillträdesdagen infaller på en helgdag så sker tillträdet den första vardagen efter.",
+  "rent": 12361,
+  "roomCount": 3.0,
+  "squareMeters": 47,
+  "floor": 4,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "garage"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-03-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.4089467,
+   "longitude": 17.8628696,
+   "locality": "Järfälla",
+   "route": "Landåstråket",
+   "streetNumber": "5A"
+  }
+ },
+ {
+  "id": "1521792",
+  "description": "3 Rum och kök\nUthyres i befintligt skick.\n\nGeneta är något av en småstadsidyll med ett eget centrum. De flesta lägenheterna har balkong eller en egen uteplats och det är nära till stora grönytor. Ett av våra ytterligare barnvänliga område. I området finns moderna eller nyrenoverade tvättstugor och självklar tillgång till hushållsnära sortering av avfall. Nära till bland annat Scaniarinken och fotbollsarena. I området finns en modern stor och fin lekplats samt butiker pizzeria, frisör, tandläkare och vårdcentral. Det finns även förskola och skola.",
+  "rent": 8886,
+  "roomCount": 3.0,
+  "squareMeters": 77,
+  "floor": 6,
+  "traits": [
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "patio"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "television_included"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   },
+   {
+    "type": "parking"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": null,
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.1939633,
+   "longitude": 17.5869414,
+   "locality": "Södertälje",
+   "route": "Prästgårdsvägen",
+   "streetNumber": "11"
+  }
+ },
+ {
+  "id": "1520376",
+  "description": "Lägenheten har genomgående trestavs lackad ekparkett. Vitmålade väggar. Garderober och köksluckor från Marbodal och vitvaror i kök är från Electrolux.\n\nBadrum har grå matt klinkers på golv och vit klinkers på väggar. Tvättpelare i badrum är från Electrolux Kommod i badrum är från Marbodal. Alla lägenheter har ett förråd på en kvm i lägenheten. Det finns inga externa förråd.\n\nÖppet fiber, hyresgästen bestämmer leverantör.\nIndividuell mätning på el och varmvatten.\n\nDenna fastighet har erhållit statligt investeringsstöd och inkomstkravet beräknas utifrån Kronofogdemyndigheternas normalbelopp. Mer information om inkomstkravet hittar du här på https://www.riksbyggen.se/att-hyra-bostad/riksbyggens-uthyrningsregler/ under rubriken ”För fastigheter som erhållit statligt investeringsstöd gäller nedan\nOmråde;\nFastigheten ligger alldeles intill Vallentuna centrum med butiker, caféer och bibliotek. Med Roslagsbanan och Vallentuna station endast ca 500 meter bort. Härifrån tar du dig enkelt till och från Stockholm utan att vara beroende av bil. I området finns gym, bad och förskola och samtidigt nära till vacker natur.\n\nPå gården kommer du hitta sandlåda, fjädergunga och grillplats när fastigheten är klar.",
+  "rent": 9549,
+  "roomCount": 3.0,
+  "squareMeters": 55,
+  "floor": 4,
+  "traits": [
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "smoker"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "parking"
+   },
+   {
+    "type": "garage"
+   },
+   {
+    "type": "dish_washer"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-04-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.5322859,
+   "longitude": 18.0845632,
+   "locality": "Vallentuna",
+   "route": "Smidesvägen",
+   "streetNumber": "4A"
+  }
+ },
+ {
+  "id": "1517938",
+  "description": "Välkommen till denna mysiga 3 rok på 80kvm. Området byggdes under 1970-talet och består av sju sexvåningshus och tio trevåningshus byggda i rött tegel. Flertalet grönytor, gångavstånd till förskola och skola samt till buss och tåg. En bit bort ligger även en badplats. Observera att ritningen kan förekomma spegelvänd. Lägenheten renoverades i mitten av 2021. Hyran inklusive kabel tv (55kr/månad) är 11213 kr/månad, värme och varmvatten ingår. El ingår ej, detta tecknas av hyresgästen. Neobo friskriver sig ifrån fel i annonstexten samt ritningen.",
+  "rent": 11213,
+  "roomCount": 3.0,
+  "squareMeters": 80,
+  "floor": 1,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   },
+   {
+    "type": "parking"
+   },
+   {
+    "type": "garage"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-02-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 58.911736,
+   "longitude": 17.9365697,
+   "locality": "Nynäshamn",
+   "route": "Backluravägen",
+   "streetNumber": "31 C"
+  }
+ },
+ {
+  "id": "1514176",
+  "description": "Välkommen till skärgårdskommunen Haninge och området Valla Park! \n\nLägenheten är ljus med stora fönster. Varje lägenhet har en så kallad fransk balkong och en stor gemensam balkong på varje våningsplan, vilken ni delar med dina tre grannar. Utanför lägenheten finner ni en stor parkliknande innergård för grill och umgänge i solen. \n\n* Värme ingår i hyran\n* Kallt & Varmt vatten ingår i hyran\n* Ett externt förrådsutrymme (kallförråd) ingår i hyran\n* Denna bostad kan även vara lämplig att dela med en vän (kompisboende) då två av rummen är identiska. Ett badrum med två handfat och två badrumsskåp  (se planlösning)\n* Exempelbilder är delvis virtuellt möblerade \n* Hyran avser 2027 års hyresnivå \n* Lägenheten ligger 2 trappor upp i huset \n\nVälkommen till Valla Park!",
+  "rent": 9882,
+  "roomCount": 3.0,
+  "squareMeters": 50,
+  "floor": 3,
+  "traits": [
+   {
+    "type": "shower"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   },
+   {
+    "type": "parking"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-01-04T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.1595741,
+   "longitude": 18.1392614,
+   "locality": "Haninge Stockholm",
+   "route": "Vallagränd",
+   "streetNumber": "13"
+  }
+ },
+ {
+  "id": "1508361",
+  "description": "Ingen kötid krävs & du får behålla dina köpoäng! Bostaden förmedlas enligt först till kvarn-principen, där vi går efter ansökningsdatum. Dessutom får du behålla dina köpoäng på HomeQ om du tackar ja till lägenheten – en stor fördel för dig som vill säkra ett nytt boende utan att förlora din plats i kön.\n\nVälkommen till Fyren – bo med havet som närmaste granne!\n \nVälkommen till Fyren i Nynäshamn – ett modernt och unikt boende där havet, ljuset och trivseln står i centrum. Här bor du i en vacker fastighet med genomtänkt arkitektur, stora glaspartier och en härlig känsla av rymd. De generösa fönsterpartierna släpper in rikligt med naturligt ljus och bjuder på en fantastisk utsikt över Östersjön.\n \nLägenheten erbjuder en rymlig balkong med stilrent glasräcke, perfekt för att njuta av morgonkaffet och den vackra havsmiljön.\n \nInvändigt möts du av en modern och stilren interiör med ekparkett i 3-stav, ljusgrå väggar och klinkergolv i hallen. Köket från Marbodal är fullt utrustat med diskmaskin, spishäll, separat ugn och mikrovågsugn. Det helkaklade badrummet erbjuder spegelskåp med belysning, duschvägg i glas och handdukstork. För extra bekvämlighet finns även egen tvättutrustning i lägenheten.\n \nHär bor du dessutom med ett bekvämt läge i Nynäshamn, med gångavstånd till pendeltågsstationen och centrum alldeles intill. I närområdet finns ett brett serviceutbud med bland annat ICA Maxi, Rusta och Dollarstore, vilket gör vardagens ärenden smidiga och lättillgängliga.\n \nFastigheten har en grönskande och upplyst innergård som bjuder in till avkoppling och gemenskap. Här finns odlingslådor, en vacker pergola, lekytor för barnen och gott om plats för cykelparkering.\nFyren är ett boende för dig som uppskattar modern komfort, ljusa ytor och närheten till havet – en plats att verkligen trivas på!\n \nÖvrig information:\n•\tAvgift för kabel-TV tillkommer med 265 kr/månad.\n•\tVärme och kallvatten ingår.\n•\tTillkomer enligt IMD, varmvatten och EL.\n•\tTvättstuga finns i fastigheten.\n \nHyran i annonsen avser 2026 års hyresnivå\n",
+  "rent": 11609,
+  "roomCount": 3.0,
+  "squareMeters": 70,
+  "floor": 3,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "smoker"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "parking"
+   },
+   {
+    "type": "garage"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-02-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 58.911034,
+   "longitude": 17.955553,
+   "locality": "Nynäshamn",
+   "route": "Telivägen",
+   "streetNumber": "13"
+  }
+ },
+ {
+  "id": "1508198",
+  "description": "Välkommen till Backluravägen 29 C.\nI Nynäshamn lever du skärgårdslivet med lagom avstånd till Stockholm. Allt som är viktigt i livet finns nära till hands när du bor i denna fina hamnstad. Allt från en mysig, levande stadskärna till en fantastisk skärgård och ett vidsträckt kulturlandskap. Här bor du i en trygg och barnvänlig småstadsmiljö med bra buss- och tågkommunikationer, samt ett brett utbud av barnomsorg och skolor. Nynäshamn erbjuder ett aktivt kultur- och föreningsliv och här finns bibliotek och konsthall. Området Backluravägen byggdes under 1970-talet och består av sju sexvåningshus och tio trevåningshus byggda i rött tegel. Det finns flertalet grönytor, gångavstånd till förskola och skola samt till buss och tåg. En bit bort ligger även en badplats. Planritningen kan komma att vara spegelvänd. ",
+  "rent": 10761,
+  "roomCount": 3.0,
+  "squareMeters": 80,
+  "floor": 4,
+  "traits": [
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "parking"
+   },
+   {
+    "type": "garage"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-02-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 58.9121985,
+   "longitude": 17.9362318,
+   "locality": "Nynäshamn",
+   "route": "Backluravägen",
+   "streetNumber": "29B"
+  }
+ },
+ {
+  "id": "1508151",
+  "description": "Ljus 3:a med en privat entrébalkong\n\nVälkommen till en modern och välplanerad trea med härligt ljusinsläpp och en egen avgränsad entrébalkong – perfekt för dig som vill kombinera ett bekvämt och tillgängligt boende med det lilla extra.\n\nPlanlösningen är öppen och social med ett stilrent Marbodal-kök i varmgrå ton som smälter samman med vardagsrummet. Här finns två sovrum i bra storlek, gott om förvaring och plats för både vardag och umgänge.\n\nKöket är utrustat med spishäll, ugn och kombinerad kyl/frys, samt förberett för diskmaskin. Badrummet är helkaklat med vitt kakel och grått klinkergolv, dusch med klarglasväggar, kommod med tvättställ, spegelskåp med belysning, handdukstork och egen kombimaskin (tvätt/tork).\n\nLägenheten har ljusa ytskikt, ekparkett i alla rum och digitalt lås från Yale Doorman – en modern lösning för trygg och smidig vardag.\n\nSom hyresgäst får du tillgång till fastighetens elbil via en bilpool – enkelt bokningsbar via app.\nUtöver hyran tillkommer individuell kostnad för el, varmvatten och värme – du betalar bara för din egen förbrukning.\n\nTillval för privat parkeringsplats erbjuds!\n\nSkicka in din ansökan redan idag – vi ser fram emot att välkomna dig!\n",
+  "rent": 12423,
+  "roomCount": 3.0,
+  "squareMeters": 53,
+  "floor": 2,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "parking"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-02-05T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.7729858,
+   "longitude": 18.725911,
+   "locality": "Norrtälje",
+   "route": "Planetvägen",
+   "streetNumber": "66C"
+  }
+ },
+ {
+  "id": "1506497",
+  "description": "",
+  "rent": 10638,
+  "roomCount": 3.0,
+  "squareMeters": 71,
+  "floor": 1,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   },
+   {
+    "type": "parking_included"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-03-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.7652094,
+   "longitude": 18.3819307,
+   "locality": "Rimbo",
+   "route": "Ekebyholmshöjden",
+   "streetNumber": "13C"
+  }
+ },
+ {
+  "id": "1505963",
+  "description": "**Rabatterad hyra under hela 2027**\nNu erbjuder vi 10 % rabatt på ordinarie hyra under hela 2027. Hyran som visas i annonsen är den rabatterade hyran.\n\nLägenheterna är inredda med moderna detaljer och inredning, ljusa väggar och med 3-stavs ekparkett. I badrummet är det kvalitativa materialval, helkaklade väggar i vitt och ljusgrått klinker på golvet.  \nKöksinredningen är från Marbodal med vita släta luckor och laminatbänkskiva. Köket är utrustat med induktionshäll, inbyggnadsugn, spisfläkt, kyl/frys samt diskmaskin. Det är även förberett för mikrovågsugn med eluttag i ett av överskåpen. Förråd, tvättmaskin och torktumlare (eller kombimaskin) finns i varje lägenhet.  \n\nKvarteret hittar du 10 minuter gångavstånd från Barkarby pendeltågsstation och en ännu kortare promenad till Nya tunnelbanan som kommer år 2027.  \n\nI kvarteret finns ett garage med 84 platser varav några är elbilsplatser.\n\nLägenheterna hyrs ut på ritning. De bilder och 3D-visningar som finns i annonsen visar exempel på hur lägenheterna ser ut invändigt. Samtliga lägenheter har samma material- och ytskiktsstandard, men planlösningarna varierar mellan bostäderna.  \n\nSveaviken PM tillämpar bakgrundskontroll vid uthyrning.\n\n\n\n**Kostnader**\n\nUtöver hyran tillkommer kostnad för din förbrukning av kall- och varmvatten samt el. Som hyresgäst behöver du inte oroa dig för att teckna egna elavtal eftersom det hanteras åt dig när du signerar ditt hyresavtal. Priset för vatten och varmvatten grundar sig på allmän VA-huvudmans taxa samt på aktuellt  \nelbolags taxa och justeras månadsvis.  \n\nTelia finns indraget i fastigheten och en debitering på 300kr/mån för paket 100/100Mbit/s via Telia för bredband och TV tillkommer på hyran.  \n\nHyran är satt enligt 2026 års hyresnivå och är förhandlad tillsammans med Hyresgästföreningen.\n\n**Sveavikens boendeapp**\n\nSom en tjänst för dig som hyresgäst hos oss, erbjuder vi en boendeapp för att skapa en bekväm vardag och sätta guldkant på tillvaron för dig som boende. I appen tar du emot viktig information från oss, anmäler fel genom vår digitala felanmälantjänst och får en överblick av dina avier samt har möjlighet att enkelt betala dessa.",
+  "rent": 12830,
+  "roomCount": 3.0,
+  "squareMeters": 53,
+  "floor": 0,
+  "traits": [
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "patio"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "garage"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-02-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.4036528,
+   "longitude": 17.8554523,
+   "locality": "Järfälla",
+   "route": "Stationsmästargatan",
+   "streetNumber": "12"
+  }
+ },
+ {
+  "id": "1504819",
+  "description": "Välkommen till Steninge Slotts fastighet 38. \nUnder 2023 färdigställdes dessa välplanerade och genomtänkta lägenheterna vid det vackra Steninge slottsby. Lägenheterna är ljusa och moderna med ett snyggt Kährs golv som skapar ett lyxigt men naturligt intryck. Njut av ett bekvämt och praktiskt boende ett stenkast ifrån Mälaren. Badrummet är fullt kaklat och klinkrat ifrån Höganäshuset med badrumsinredningen ifrån IFÖ. Alla badrummen har egen tvättmaskin och torktumlare samt en handdukstork. \n\nKökets inredning är i hög kvalitet och i tidlöst vit ifrån HTH. Vitvarorna är alla ifrån Cylinda, med dubbel kyl och frys i de större lägenheterna och delad kyl/frys i de mindre. Alla lägenheter är också utrustade med både diskmaskin, häll och ugn. \n\nOmrådet är nyskapat och på stark frammarsch. Det har producerats ca 750 nya bostäder i området, vilket skapar liv. Allt man kan behöva finns i området, ifrån restauranger och shopping, till skola och stall. https://steningeslottsby.se Bilderna är exempelbilder på en av lägenheterna i fastigheten, men samma materialval är genomgående i alla.",
+  "rent": 10659,
+  "roomCount": 3.0,
+  "squareMeters": 69,
+  "floor": 1,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "television_included"
+   },
+   {
+    "type": "parking"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-02-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.6057498,
+   "longitude": 17.7992184,
+   "locality": "Sigtuna",
+   "route": "Steninge Slottsväg",
+   "streetNumber": "149 A"
+  }
+ },
+ {
+  "id": "1501808",
+  "description": "Rymlig 3:a i två plan med egen ingång – mitt emot Ljusterö Torg\n\nIngen kötid. Förstahandskontrakt utan inskränkning och låg hyra tack vare statligt investeringsstöd. Fiber, tv och diskmaskin ingår i hyran.\n\nHyran höjs med 2,7 % till 12 902 kr/mån inkl. tillägg från 1 mars 2027.\n\n84 m² i två plan med egen ingång direkt utifrån. Ekparkett i alla rum, helkaklat badrum, modernt kök och egen tvätt/tork.\n\nMataffär, restauranger och butiker ligger tvärs över gatan, skolan 200 meter bort och bussen stannar utanför. Ca 1 timme med bil till centrala Stockholm och bilfärjan går året runt.\n\nMax 4 personer i hushållet.\n\n* Internet/fiber och tv-box samt diskmaskin ingår i hyran och tecknas genom ett separat tillvalsavtal.\n** Interiörbilderna är från en annan planlösning och kan avvika från lägenheten.",
+  "rent": 12577,
+  "roomCount": 3.0,
+  "squareMeters": 84,
+  "floor": 1,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "internet_included"
+   },
+   {
+    "type": "television_included"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   },
+   {
+    "type": "parking"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-01-18T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.5250257,
+   "longitude": 18.6084186,
+   "locality": "Ljusterö",
+   "route": "Harald Linds Väg",
+   "streetNumber": "32"
+  }
+ },
+ {
+  "id": "1492895",
+  "description": "Rymlig 3:a i två plan med egen ingång – mitt emot Ljusterö Torg\n\nIngen kötid. Förstahandskontrakt utan inskränkning och låg hyra tack vare statligt investeringsstöd. Fiber, tv och diskmaskin ingår i hyran.\n\nHyran höjs med 2,7 % till 12 902 kr/mån inkl. tillägg från 1 mars 2027.\n\n84 m² i två plan med egen ingång direkt utifrån. Ekparkett i alla rum, helkaklat badrum, modernt kök och egen tvätt/tork.\n\nMataffär, restauranger och butiker ligger tvärs över gatan, skolan 200 meter bort och bussen stannar utanför. Ca 1 timme med bil till centrala Stockholm och bilfärjan går året runt.\n\nMax 4 personer i hushållet.\n\n* Internet/fiber och tv-box samt diskmaskin ingår i hyran och tecknas genom ett separat tillvalsavtal.\n** Interiörbilderna är från en annan planlösning och kan avvika från lägenheten.",
+  "rent": 12577,
+  "roomCount": 3.0,
+  "squareMeters": 84,
+  "floor": 1,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "internet_included"
+   },
+   {
+    "type": "television_included"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   },
+   {
+    "type": "parking"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-01-18T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.5248767,
+   "longitude": 18.6085805,
+   "locality": "Ljusterö",
+   "route": "Harald Linds Väg",
+   "streetNumber": "28"
+  }
+ },
+ {
+  "id": "1491189",
+  "description": "Välkommen till denna ljusa och luftiga lägenhet, där kök och vardagsrum smälter samman i en halvöppen planlösning. Här finns gott om plats för både ett stort middagsbord och en bekväm soffgrupp för härliga stunder med familj och vänner. Rymliga sovrum med angränsande klädkammare för god förvaring. Stora fönsterpartier skapar en härlig rymd och fyller rummen med naturligt ljus. \n\nIngen kötid krävs & du får behålla dina köpoäng! Bostaden förmedlas enligt först till kvarn-principen, där vi går efter ansökningsdatum. Dessutom får du behålla dina köpoäng på HomeQ om du tackar ja till lägenheten – en stor fördel för dig som vill säkra ett nytt boende utan att förlora din plats i kön.\n\nVälkommen till Utsikten – ett boende där modern komfort möter skärgårdens natursköna omgivningar!\n \nHär erbjuds ljusa och trivsamma lägenheter med genomtänkta planlösningar och öppna, sociala ytor. Kök och vardagsrum samspelar i en öppen planlösning som skapar en luftig och inbjudande känsla. Här finns gott om plats för både matgrupp och en bekväm soffhörna. De rymliga köken erbjuder bra förvaringsmöjligheter och generösa arbetsytor. I vissa lägenheter finns även ett separat sovrum med eget badrum och praktisk walk-in-closet. Stora fönsterpartier släpper in rikligt med naturligt ljus och skapar en härlig känsla av rymd. Externt lägenhetsförråd ingår.\n \nMed en hisnande utsikt över skärgården och endast cirka 40 minuter från Stockholm är Utsikten ett perfekt boende för dig som vill kombinera stadsliv med närhet till natur och hav. Här bor du med närhet till både centrum och vackra skärgårdsmiljöer. Pendeltåget når du enkelt till fots eller med cykel, vilket gör vardagspendlingen smidig. Här får du helt enkelt det bästa av två världar – ett bekvämt boende med naturen runt hörnet och staden inom räckhåll.\n \nFörråd ingår i hyran och parkeringsplatser finns tillgängliga för direktuthyrning i samband med inflyttning.\nTvättstuga finns i fastigheten.\n \nBredband och TV\nBredband beställs via vår aktiveringsportal: http://bredband.obenetwork.com. Aktiveringen sker automatiskt och tjänsten är igång inom 2–3 minuter efter beställning.\nTV distribueras via Obenetworks fibernät och tillhandahålls av Sappa. Information om priser och kanalpaket hittar du på www.sappa.se.\n \nDrift och övrig information\nVärme och kallvatten ingår i hyran. El och varmvatten debiteras separat efter faktisk förbrukning genom individuell mätning (IMD).\nObservera att bilderna i annonsen är exempelbilder från bostäder med motsvarande standard. Avvikelser kan förekomma.\n \nHyran i annonsen avser 2026 års hyresnivå\n\nObservera att bilderna som visas i annonsen är exempelbilder från en bostad med samma standard. Avvikelser kan förekomma på exempelbilderna.\n",
+  "rent": 12976,
+  "roomCount": 3.0,
+  "squareMeters": 84,
+  "floor": 4,
+  "traits": [
+   {
+    "type": "shower"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "smoker"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "parking"
+   },
+   {
+    "type": "garage"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-02-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 58.91552,
+   "longitude": 17.952648,
+   "locality": "Nynäshamn",
+   "route": "Utsiktsvägen",
+   "streetNumber": "8D"
+  }
+ },
+ {
+  "id": "1482751",
+  "description": "Ingen kötid krävs & du får behålla dina köpoäng! Bostaden förmedlas enligt först till kvarn-principen, där vi går efter ansökningsdatum. Dessutom får du behålla dina köpoäng på HomeQ om du tackar ja till lägenheten – en stor fördel för dig som vill säkra ett nytt boende utan att förlora din plats i kön.\n\nVälkommen till Fyren – bo med havet som närmaste granne!\n \nVälkommen till Fyren i Nynäshamn – ett modernt och unikt boende där havet, ljuset och trivseln står i centrum. Här bor du i en vacker fastighet med genomtänkt arkitektur, stora glaspartier och en härlig känsla av rymd. De generösa fönsterpartierna släpper in rikligt med naturligt ljus och bjuder på en fantastisk utsikt över Östersjön.\n \nLägenheten erbjuder en rymlig balkong med stilrent glasräcke, perfekt för att njuta av morgonkaffet och den vackra havsmiljön.\n \nInvändigt möts du av en modern och stilren interiör med ekparkett i 3-stav, ljusgrå väggar och klinkergolv i hallen. Köket från Marbodal är fullt utrustat med diskmaskin, spishäll, separat ugn och mikrovågsugn. Det helkaklade badrummet erbjuder spegelskåp med belysning, duschvägg i glas och handdukstork. För extra bekvämlighet finns även egen tvättutrustning i lägenheten.\n \nHär bor du dessutom med ett bekvämt läge i Nynäshamn, med gångavstånd till pendeltågsstationen och centrum alldeles intill. I närområdet finns ett brett serviceutbud med bland annat ICA Maxi, Rusta och Dollarstore, vilket gör vardagens ärenden smidiga och lättillgängliga.\n \nFastigheten har en grönskande och upplyst innergård som bjuder in till avkoppling och gemenskap. Här finns odlingslådor, en vacker pergola, lekytor för barnen och gott om plats för cykelparkering.\nFyren är ett boende för dig som uppskattar modern komfort, ljusa ytor och närheten till havet – en plats att verkligen trivas på!\n \nÖvrig information:\n•\tAvgift för kabel-TV tillkommer med 265 kr/månad.\n•\tVärme och kallvatten ingår.\n•\tTillkomer enligt IMD, varmvatten och EL.\n•\tTvättstuga finns i fastigheten.\n \nHyran i annonsen avser 2026 års hyresnivå\n",
+  "rent": 12932,
+  "roomCount": 3.0,
+  "squareMeters": 80,
+  "floor": 2,
+  "traits": [
+   {
+    "type": "shower"
+   },
+   {
+    "type": "smoker"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "heat_included"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": "2027-02-01T00:00:00Z",
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 58.91105,
+   "longitude": 17.956345,
+   "locality": "Nynäshamn",
+   "route": "Telivägen",
+   "streetNumber": "7"
+  }
+ },
+ {
+  "id": "1253824",
+  "description": "Trevlig 3rok lägenhet\nvitmålade väggar, \nrenoverat badrum\nLinoliumgolv\nkyl/frys\nBredband väljer du på bredbandsval.se, el via Hallstaviks elverk \nHyran är för 2026\n",
+  "rent": 9588,
+  "roomCount": 3.0,
+  "squareMeters": 78,
+  "floor": 1,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "television_included"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   },
+   {
+    "type": "parking"
+   },
+   {
+    "type": "garage"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": null,
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 60.0530935,
+   "longitude": 18.5870105,
+   "locality": "Norrtälje",
+   "route": "Kustvägen",
+   "streetNumber": "11C"
+  }
+ },
+ {
+  "id": "1455660",
+  "description": "3 Rum och Kök\nRenoverad År 2019\nlägenheten uthyres i befintligt skick.\n\nRonna är ett livfullt område norr om Södertälje centrum med närhet till service, skolor och grönområden. Här finns ett brett utbud av butiker, restauranger och mötesplatser, samtidigt som du har goda kommunikationer med buss till både Södertälje centrum och pendeltåget mot Stockholm. Området präglas av sin mångfald och erbjuder allt från lägenheter till radhus, med parker och naturområden som ger utrymme för rekreation och fritid.",
+  "rent": 11643,
+  "roomCount": 3.0,
+  "squareMeters": 79,
+  "floor": 2,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "patio"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "television_included"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   },
+   {
+    "type": "parking"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": null,
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.202192,
+   "longitude": 17.5825205,
+   "locality": "Södertälje",
+   "route": "Hyggesvägen",
+   "streetNumber": "3"
+  }
+ },
+ {
+  "id": "1412663",
+  "description": "Trevlig renoverad 3rok lägenhet\nParkettgolv, \nvitmålade väggar, \nrenoverat kök, \nrenoverat badrum\ndiskmaskin\nköksfläkt\nspishäll\nugn\nkyl\nfrys\nBredband väljer du på bredbandsval.se, el via Hallstaviks elverk \nHyran är för 2026\n",
+  "rent": 10542,
+  "roomCount": 3.0,
+  "squareMeters": 78,
+  "floor": 1,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "television_included"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   },
+   {
+    "type": "parking"
+   },
+   {
+    "type": "garage"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": null,
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 60.0530935,
+   "longitude": 18.5870105,
+   "locality": "Norrtälje",
+   "route": "Kustvägen",
+   "streetNumber": "11A"
+  }
+ },
+ {
+  "id": "1403391",
+  "description": "3 Rum och Kök\nInglasad balkong\nRenoverad År 2021\nUthyres i befintligt skick.\n\nGeneta är något av en småstadsidyll med ett eget centrum. De flesta lägenheterna har balkong eller en egen uteplats och det är nära till stora grönytor. Ett av våra ytterligare barnvänliga område. I området finns moderna eller nyrenoverade tvättstugor och självklar tillgång till hushållsnära sortering av avfall. Nära till bland annat Scaniarinken och fotbollsarena. I området finns en modern stor och fin lekplats samt butiker pizzeria, frisör, tandläkare och vårdcentral. Det finns även förskola och skola.\n",
+  "rent": 11793,
+  "roomCount": 3.0,
+  "squareMeters": 77,
+  "floor": 5,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "patio"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "television_included"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   },
+   {
+    "type": "parking"
+   },
+   {
+    "type": "garage"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": null,
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.1943756,
+   "longitude": 17.5888892,
+   "locality": "Södertälje",
+   "route": "Prästgårdsvägen",
+   "streetNumber": "13"
+  }
+ },
+ {
+  "id": "1403211",
+  "description": "3 Rum och Kök\nRenoverad År 2017\nUthyres i befintligt skick\nLägenheten ligger en halv trappa upp.\n\nRonna är ett livfullt område norr om Södertälje centrum med närhet till service, skolor och grönområden. Här finns ett brett utbud av butiker, restauranger och mötesplatser, samtidigt som du har goda kommunikationer med buss till både Södertälje centrum och pendeltåget mot Stockholm. Området präglas av sin mångfald och erbjuder allt från lägenheter till radhus, med parker och naturområden som ger utrymme för rekreation och fritid.",
+  "rent": 11644,
+  "roomCount": 3.0,
+  "squareMeters": 79,
+  "floor": 0,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "patio"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "television_included"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   },
+   {
+    "type": "parking"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": null,
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.2024534,
+   "longitude": 17.5846461,
+   "locality": "Södertälje",
+   "route": "Hyggesvägen",
+   "streetNumber": "14"
+  }
+ },
+ {
+  "id": "1363028",
+  "description": "4 Rum och Kök\nRenoverad År 2018\nUthyres i befintligt skick\n\nFornhöjden är ett populärt bostadsområde strax öster om Södertälje centrum. Här bor du med närhet till både stadens utbud och fina grönområden för promenader och fritidsaktiviteter. Området erbjuder skolor, förskolor och service i närområdet, samt smidiga bussförbindelser som snabbt tar dig till pendeltåget och vidare mot Stockholm. Ett trivsamt och praktiskt boende för både barnfamiljer och pendlande. Finns stor lekplats i angränsning till området.",
+  "rent": 11664,
+  "roomCount": 4.0,
+  "squareMeters": 75,
+  "floor": 0,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "balcony"
+   },
+   {
+    "type": "elevator"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "patio"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "security_door"
+   },
+   {
+    "type": "television_included"
+   },
+   {
+    "type": "heat_included"
+   },
+   {
+    "type": "water_included"
+   },
+   {
+    "type": "parking"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": null,
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.1942234,
+   "longitude": 17.6659875,
+   "locality": "Södertälje",
+   "route": "Fornhöjdsvägen",
+   "streetNumber": "70"
+  }
+ },
+ {
+  "id": "1361463",
+  "description": "Trivsam och välplanerad bostad om 55 kvm i lugnt villaområde. Öppen planlösning mellan kök och vardagsrum ger en social och rymlig känsla.\n\nBostaden har två separata rum som kan användas som sovrum, barnrum eller kontor. Helkaklat badrum med dusch samt praktiska tvättmöjligheter. Här bor du i ett lugnt område med närhet till både natur och allmänna kommunikationer. *Gemensam tvättstuga*",
+  "rent": 12000,
+  "roomCount": 3.0,
+  "squareMeters": 55,
+  "floor": 1,
+  "traits": [
+   {
+    "type": "dish_washer"
+   },
+   {
+    "type": "washing_machine"
+   },
+   {
+    "type": "shower"
+   },
+   {
+    "type": "tumble_dryer"
+   },
+   {
+    "type": "shared_washing_area"
+   },
+   {
+    "type": "pets"
+   },
+   {
+    "type": "parking"
+   }
+  ],
+  "tenantBaseFee": 0,
+  "duration": {
+   "startOptimal": null,
+   "endUfn": true
+  },
+  "location": {
+   "latitude": 59.2197865,
+   "longitude": 18.2098566,
+   "locality": "tyresö",
+   "route": "Klockvägen",
+   "streetNumber": "3"
+  }
+ }
+]

@@ -1,0 +1,4306 @@
+[
+ {
+  "id": "1536946",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 66,
+  "rent": 12833,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Skogås",
+   "route": "Storvretsvägen",
+   "streetNumber": "107"
+  }
+ },
+ {
+  "id": "1536936",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 58,
+  "rent": 11433,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Skogås",
+   "route": "Klövjestigen",
+   "streetNumber": "2"
+  }
+ },
+ {
+  "id": "1536930",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 40,
+  "rent": 9333,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Skogås",
+   "route": "Storvretsvägen",
+   "streetNumber": "107"
+  }
+ },
+ {
+  "id": "1536926",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 44,
+  "rent": 9800,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Skogås",
+   "route": "Klövjestigen",
+   "streetNumber": "10"
+  }
+ },
+ {
+  "id": "1536924",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 50,
+  "rent": 10500,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Skogås",
+   "route": "Storvretsvägen",
+   "streetNumber": "107"
+  }
+ },
+ {
+  "id": "1536918",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 66,
+  "rent": 12833,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Skogås",
+   "route": "Storvretsvägen",
+   "streetNumber": "107"
+  }
+ },
+ {
+  "id": "1536877",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 69,
+  "rent": 12619,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Botkyrka",
+   "route": "Sjöfrökens väg",
+   "streetNumber": "11"
+  }
+ },
+ {
+  "id": "1536875",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 51,
+  "rent": 10190,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Botkyrka",
+   "route": "Tegelängsvägen",
+   "streetNumber": "28"
+  }
+ },
+ {
+  "id": "1536874",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 49,
+  "rent": 10911,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Botkyrka",
+   "route": "Sjöfrökens väg",
+   "streetNumber": "15"
+  }
+ },
+ {
+  "id": "1536873",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 70,
+  "rent": 12410,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Botkyrka",
+   "route": "Sjöfrökens väg",
+   "streetNumber": "4"
+  }
+ },
+ {
+  "id": "1536871",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 58,
+  "rent": 11166,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Botkyrka",
+   "route": "Sjöfrökens väg",
+   "streetNumber": "4"
+  }
+ },
+ {
+  "id": "1536870",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 10469,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Botkyrka",
+   "route": "Sjöfrökens väg",
+   "streetNumber": "4"
+  }
+ },
+ {
+  "id": "1536868",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 50,
+  "rent": 10051,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Botkyrka",
+   "route": "Sjöfrökens väg",
+   "streetNumber": "4"
+  }
+ },
+ {
+  "id": "1536866",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 45,
+  "rent": 10354,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Botkyrka",
+   "route": "Sjöfrökens väg",
+   "streetNumber": "4"
+  }
+ },
+ {
+  "id": "1536836",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 43,
+  "rent": 11164,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Tumba",
+   "route": "Trollsländevägen",
+   "streetNumber": "5B"
+  }
+ },
+ {
+  "id": "1536834",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 49,
+  "rent": 12291,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Tumba",
+   "route": "Trollsländevägen",
+   "streetNumber": "12"
+  }
+ },
+ {
+  "id": "1536832",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 46,
+  "rent": 11810,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Tumba",
+   "route": "Skäcklingevägen",
+   "streetNumber": "20"
+  }
+ },
+ {
+  "id": "1536683",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 48,
+  "rent": 12623,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Kungsängen",
+   "route": "Hjortronvägen",
+   "streetNumber": "28"
+  }
+ },
+ {
+  "id": "1536680",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 46,
+  "rent": 12383,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Kungsängen",
+   "route": "Hjortronvägen",
+   "streetNumber": "26"
+  }
+ },
+ {
+  "id": "1536678",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 11508,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Kungsängen",
+   "route": "Dansbanevägen",
+   "streetNumber": "4"
+  }
+ },
+ {
+  "id": "1536672",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 50,
+  "rent": 10366,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Segersällsvägen",
+   "streetNumber": "45"
+  }
+ },
+ {
+  "id": "1536671",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 50,
+  "rent": 10366,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Segersällsvägen",
+   "streetNumber": "45"
+  }
+ },
+ {
+  "id": "1536670",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 49,
+  "rent": 10206,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Segersällsvägen",
+   "streetNumber": "45"
+  }
+ },
+ {
+  "id": "1536668",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 10664,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Segersällsvägen",
+   "streetNumber": "45"
+  }
+ },
+ {
+  "id": "1536667",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 10664,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Segersällsvägen",
+   "streetNumber": "45"
+  }
+ },
+ {
+  "id": "1536659",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 51,
+  "rent": 10481,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Segersällsvägen",
+   "streetNumber": "41"
+  }
+ },
+ {
+  "id": "1536551",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 59,
+  "rent": 12059,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Ribby Allé",
+   "streetNumber": "134C"
+  }
+ },
+ {
+  "id": "1536387",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 80,
+  "rent": 13000,
+  "furnished": false,
+  "startDate": "2027-01-15T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Forvägen",
+   "streetNumber": "11"
+  }
+ },
+ {
+  "id": "1536388",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 80,
+  "rent": 13000,
+  "furnished": false,
+  "startDate": "2027-01-15T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Forvägen",
+   "streetNumber": "3"
+  }
+ },
+ {
+  "id": "1535936",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 52,
+  "rent": 12912,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Enköpingsvägen",
+   "streetNumber": "21D"
+  }
+ },
+ {
+  "id": "1535878",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 50,
+  "rent": 11941,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Handkvarnsgränd",
+   "streetNumber": "2"
+  }
+ },
+ {
+  "id": "1338800",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 44,
+  "rent": 8992,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Utsiktsvägen",
+   "streetNumber": "8B"
+  }
+ },
+ {
+  "id": "1535711",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 44,
+  "rent": 10836,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Skärholmen",
+   "route": "Ålgrytevägen",
+   "streetNumber": "118"
+  }
+ },
+ {
+  "id": "1535702",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 44,
+  "rent": 10836,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Skärholmen",
+   "route": "Ålgrytevägen",
+   "streetNumber": "118"
+  }
+ },
+ {
+  "id": "1535272",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 54,
+  "rent": 9602,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Kungsängen",
+   "route": "Slånbärsvägen",
+   "streetNumber": "2"
+  }
+ },
+ {
+  "id": "1535269",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 60,
+  "rent": 10624,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Kungsängen",
+   "route": "Slånbärsvägen",
+   "streetNumber": "2"
+  }
+ },
+ {
+  "id": "1533165",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 45,
+  "rent": 12954,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Vardövägen",
+   "streetNumber": "53"
+  }
+ },
+ {
+  "id": "1533023",
+  "bedroomCount": null,
+  "roomCount": 4.0,
+  "squareMeters": 88,
+  "rent": 12835,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Bryggargatan",
+   "streetNumber": "6B"
+  }
+ },
+ {
+  "id": "1532888",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 51,
+  "rent": 11716,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Uttran",
+   "route": "Sandstuguvägen",
+   "streetNumber": "12B"
+  }
+ },
+ {
+  "id": "1532856",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 43,
+  "rent": 10734,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Malstensgränd",
+   "streetNumber": "3"
+  }
+ },
+ {
+  "id": "1532811",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 11579,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Riddarvägen",
+   "streetNumber": "12"
+  }
+ },
+ {
+  "id": "1532809",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 7167,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Norrtälje",
+   "route": "Safirgatan",
+   "streetNumber": "13"
+  }
+ },
+ {
+  "id": "1532806",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 7167,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Norrtälje",
+   "route": "Safirgatan",
+   "streetNumber": "13"
+  }
+ },
+ {
+  "id": "1532632",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 62,
+  "rent": 8826,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Bandhagen",
+   "route": "Kvarntorpsgränd",
+   "streetNumber": "5"
+  }
+ },
+ {
+  "id": "1532627",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 76,
+  "rent": 10776,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Bandhagen",
+   "route": "Olshammarsgatan",
+   "streetNumber": "61"
+  }
+ },
+ {
+  "id": "1532617",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 58,
+  "rent": 9455,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Vardövägen",
+   "streetNumber": "57"
+  }
+ },
+ {
+  "id": "1532612",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 11579,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Riddarvägen",
+   "streetNumber": "12"
+  }
+ },
+ {
+  "id": "1532610",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 11696,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Rustningsgränd",
+   "streetNumber": "2"
+  }
+ },
+ {
+  "id": "1532602",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 84,
+  "rent": 12501,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Bandhagen",
+   "route": "Hagsätra Torg",
+   "streetNumber": "21"
+  }
+ },
+ {
+  "id": "1532589",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 81,
+  "rent": 12198,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Bandhagen",
+   "route": "Glanshammarsgatan",
+   "streetNumber": "41"
+  }
+ },
+ {
+  "id": "1532273",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 54,
+  "rent": 12392,
+  "furnished": false,
+  "startDate": "2027-04-07T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Uttran",
+   "route": "Elsa Beskows Torg",
+   "streetNumber": "5"
+  }
+ },
+ {
+  "id": "1532271",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 47,
+  "rent": 11245,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Uttran",
+   "route": "Elsa Beskows Torg",
+   "streetNumber": "3"
+  }
+ },
+ {
+  "id": "1532242",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 45,
+  "rent": 8010,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Utsiktsvägen",
+   "streetNumber": "8C"
+  }
+ },
+ {
+  "id": "1532232",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 45,
+  "rent": 12760,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Vallentuna",
+   "route": "Kristinebergsvägen",
+   "streetNumber": "5"
+  }
+ },
+ {
+  "id": "1532146",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 49,
+  "rent": 11129,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nykvarn",
+   "route": "Centrumvägen",
+   "streetNumber": "8F"
+  }
+ },
+ {
+  "id": "1531842",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 47,
+  "rent": 12197,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Saltsjö-boo",
+   "route": "Edövägen",
+   "streetNumber": "2B"
+  }
+ },
+ {
+  "id": "1530965",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 43,
+  "rent": 10407,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Uttran",
+   "route": "Tant Gröns Väg",
+   "streetNumber": "5"
+  }
+ },
+ {
+  "id": "1530917",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 62,
+  "rent": 7800,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Ormbergsvägen",
+   "streetNumber": "3"
+  }
+ },
+ {
+  "id": "1530892",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 52,
+  "rent": 11718,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Uttran",
+   "route": "Elsa Beskows Torg",
+   "streetNumber": "5"
+  }
+ },
+ {
+  "id": "1530891",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 43,
+  "rent": 10569,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Uttran",
+   "route": "Tant Gröns Väg",
+   "streetNumber": "7"
+  }
+ },
+ {
+  "id": "1530890",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 60,
+  "rent": 9186,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Ormbergsvägen",
+   "streetNumber": "32"
+  }
+ },
+ {
+  "id": "1530885",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 12011,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Uttran",
+   "route": "Sandstuguvägen",
+   "streetNumber": "14"
+  }
+ },
+ {
+  "id": "1530876",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 43,
+  "rent": 10177,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Uttran",
+   "route": "Tant Gröns Väg",
+   "streetNumber": "2"
+  }
+ },
+ {
+  "id": "1530875",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 11752,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Uttran",
+   "route": "Sandstuguvägen",
+   "streetNumber": "14"
+  }
+ },
+ {
+  "id": "1530869",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 64,
+  "rent": 12841,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Uttran",
+   "route": "Sandstuguvägen",
+   "streetNumber": "14"
+  }
+ },
+ {
+  "id": "1530832",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 55,
+  "rent": 12278,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Riddarvägen",
+   "streetNumber": "6"
+  }
+ },
+ {
+  "id": "1530823",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 49,
+  "rent": 11100,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Husarvägen",
+   "streetNumber": "36"
+  }
+ },
+ {
+  "id": "1530332",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 45,
+  "rent": 12954,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Vardövägen",
+   "streetNumber": "49"
+  }
+ },
+ {
+  "id": "1530155",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 49,
+  "rent": 10156,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Kungsängen",
+   "route": "Pettersbergsvägen",
+   "streetNumber": "10"
+  }
+ },
+ {
+  "id": "1530098",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 61,
+  "rent": 10125,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Bro",
+   "route": "Sparres väg",
+   "streetNumber": "13"
+  }
+ },
+ {
+  "id": "1529637",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 45,
+  "rent": 7964,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Bryggargatan",
+   "streetNumber": "6C"
+  }
+ },
+ {
+  "id": "1529590",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 40,
+  "rent": 11042,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Tullinge",
+   "route": "Skrinnarstigen",
+   "streetNumber": "2B"
+  }
+ },
+ {
+  "id": "1529494",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 40,
+  "rent": 8330,
+  "furnished": false,
+  "startDate": "2027-01-15T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Haninge Stockholm",
+   "route": "Vallagränd",
+   "streetNumber": "11"
+  }
+ },
+ {
+  "id": "1529468",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 46,
+  "rent": 12616,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Ladugårdsgatan",
+   "streetNumber": "25"
+  }
+ },
+ {
+  "id": "1529337",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 59,
+  "rent": 12059,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Ribby Allé",
+   "streetNumber": "130D"
+  }
+ },
+ {
+  "id": "1529176",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 47,
+  "rent": 12394,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Veddestabron",
+   "streetNumber": "8A"
+  }
+ },
+ {
+  "id": "1528924",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 52,
+  "rent": 9058,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Södertälje",
+   "route": "Turingelunden",
+   "streetNumber": "3"
+  }
+ },
+ {
+  "id": "1528917",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 59,
+  "rent": 9152,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Södertälje",
+   "route": "Fornhöjdsvägen",
+   "streetNumber": "78"
+  }
+ },
+ {
+  "id": "1528916",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 49,
+  "rent": 10100,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Södertälje ",
+   "route": "Björnövägen",
+   "streetNumber": "2"
+  }
+ },
+ {
+  "id": "1528909",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 62,
+  "rent": 9701,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Södertälje",
+   "route": "Fornhöjdsvägen",
+   "streetNumber": "72"
+  }
+ },
+ {
+  "id": "1528904",
+  "bedroomCount": null,
+  "roomCount": 5.0,
+  "squareMeters": 103,
+  "rent": 10117,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Södertälje",
+   "route": "Hyggesvägen",
+   "streetNumber": "9"
+  }
+ },
+ {
+  "id": "1528668",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 47,
+  "rent": 12377,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Landågatan",
+   "streetNumber": "5C"
+  }
+ },
+ {
+  "id": "1528085",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 58,
+  "rent": 12805,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Vardövägen",
+   "streetNumber": "49"
+  }
+ },
+ {
+  "id": "1527981",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 42,
+  "rent": 10687,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sollentuna",
+   "route": "Solstigen",
+   "streetNumber": "37"
+  }
+ },
+ {
+  "id": "1526556",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 60,
+  "rent": 11900,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Rönninge",
+   "route": "Söderby gårds väg",
+   "streetNumber": "58"
+  }
+ },
+ {
+  "id": "1526485",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 78,
+  "rent": 12569,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Bandhagen",
+   "route": "Hagsätra Torg",
+   "streetNumber": "10"
+  }
+ },
+ {
+  "id": "1526484",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 59,
+  "rent": 12059,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Ribby Allé",
+   "streetNumber": "120B"
+  }
+ },
+ {
+  "id": "1525936",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 45,
+  "rent": 11123,
+  "furnished": false,
+  "startDate": "2027-01-15T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Ciderfabrikens väg",
+   "streetNumber": "19"
+  }
+ },
+ {
+  "id": "1525934",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 63,
+  "rent": 8925,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Ormbergsvägen",
+   "streetNumber": "2"
+  }
+ },
+ {
+  "id": "1525928",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 45,
+  "rent": 11123,
+  "furnished": false,
+  "startDate": "2027-02-15T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Ciderfabrikens väg",
+   "streetNumber": "17"
+  }
+ },
+ {
+  "id": "1525910",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 43,
+  "rent": 10860,
+  "furnished": false,
+  "startDate": "2027-01-15T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Ciderfabrikens väg",
+   "streetNumber": "15"
+  }
+ },
+ {
+  "id": "1525909",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 44,
+  "rent": 10991,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Ciderfabrikens väg",
+   "streetNumber": "19"
+  }
+ },
+ {
+  "id": "1525650",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 12837,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Enköpingsvägen",
+   "streetNumber": "23A"
+  }
+ },
+ {
+  "id": "1525944",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 60,
+  "rent": 9185,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Bandhagen",
+   "route": "Askersundsgatan",
+   "streetNumber": "6"
+  }
+ },
+ {
+  "id": "1525918",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 71,
+  "rent": 10902,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Bandhagen",
+   "route": "Bäverdammsgränd",
+   "streetNumber": "12"
+  }
+ },
+ {
+  "id": "1525402",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 73,
+  "rent": 10946,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Utsiktsvägen",
+   "streetNumber": "9B"
+  }
+ },
+ {
+  "id": "1525385",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 40,
+  "rent": 8282,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Utsiktsvägen",
+   "streetNumber": "9B"
+  }
+ },
+ {
+  "id": "1525379",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 55,
+  "rent": 9903,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Utsiktsvägen",
+   "streetNumber": "8D"
+  }
+ },
+ {
+  "id": "1525242",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 59,
+  "rent": 12059,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Ribby Allé",
+   "streetNumber": "136C"
+  }
+ },
+ {
+  "id": "1525241",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 58,
+  "rent": 11905,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Ribby Allé",
+   "streetNumber": "100"
+  }
+ },
+ {
+  "id": "1525228",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 46,
+  "rent": 12033,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Kungsängen",
+   "route": "Hjortronvägen",
+   "streetNumber": "24"
+  }
+ },
+ {
+  "id": "1525203",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 48,
+  "rent": 11326,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Märsta",
+   "route": "Mejeriets väg",
+   "streetNumber": "7E"
+  }
+ },
+ {
+  "id": "1525101",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 50,
+  "rent": 12944,
+  "furnished": false,
+  "startDate": "2027-03-04T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Haninge",
+   "route": "Rudsjöterrassen",
+   "streetNumber": "6"
+  }
+ },
+ {
+  "id": "1524980",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 56,
+  "rent": 11749,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Botkyrka",
+   "route": "Rullstensvägen",
+   "streetNumber": "81"
+  }
+ },
+ {
+  "id": "1525286",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 47,
+  "rent": 12361,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Landåstråket",
+   "streetNumber": "5A"
+  }
+ },
+ {
+  "id": "1524550",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 11508,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Kungsängen",
+   "route": "Dansbanevägen",
+   "streetNumber": "2"
+  }
+ },
+ {
+  "id": "1524493",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 59,
+  "rent": 10328,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Utsiktsvägen",
+   "streetNumber": "9B"
+  }
+ },
+ {
+  "id": "1524476",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 43,
+  "rent": 11601,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Handen",
+   "route": "Ingrid horns väg",
+   "streetNumber": "19"
+  }
+ },
+ {
+  "id": "1524467",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 40,
+  "rent": 8434,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Utsiktsvägen",
+   "streetNumber": "8B"
+  }
+ },
+ {
+  "id": "1524458",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 48,
+  "rent": 10156,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Vallentuna",
+   "route": "Lindövägen",
+   "streetNumber": "102"
+  }
+ },
+ {
+  "id": "1524272",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 45,
+  "rent": 9091,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Utsiktsvägen",
+   "streetNumber": "8B"
+  }
+ },
+ {
+  "id": "1523656",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 8512,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Utsiktsvägen",
+   "streetNumber": "8B"
+  }
+ },
+ {
+  "id": "1523576",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 8512,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Utsiktsvägen",
+   "streetNumber": "8B"
+  }
+ },
+ {
+  "id": "1523398",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 11944,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Herculesgatan",
+   "streetNumber": "23"
+  }
+ },
+ {
+  "id": "1523389",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 49,
+  "rent": 13011,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Herculesgatan",
+   "streetNumber": "33"
+  }
+ },
+ {
+  "id": "1523304",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 48,
+  "rent": 9588,
+  "furnished": false,
+  "startDate": "2027-01-05T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Uttran",
+   "route": "Sandstuguvägen",
+   "streetNumber": "4"
+  }
+ },
+ {
+  "id": "1521792",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 77,
+  "rent": 8886,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Södertälje",
+   "route": "Prästgårdsvägen",
+   "streetNumber": "11"
+  }
+ },
+ {
+  "id": "1521787",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 44,
+  "rent": 9836,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sollentuna",
+   "route": "Lomvägen",
+   "streetNumber": "23F"
+  }
+ },
+ {
+  "id": "1521779",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 62,
+  "rent": 9511,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Södertälje",
+   "route": "Fornhöjdsvägen",
+   "streetNumber": "68"
+  }
+ },
+ {
+  "id": "1521776",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 64,
+  "rent": 9837,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Södertälje",
+   "route": "Prästgårdsvägen",
+   "streetNumber": "5"
+  }
+ },
+ {
+  "id": "1521706",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 64,
+  "rent": 9700,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Södertälje",
+   "route": "Prästgårdsvägen",
+   "streetNumber": "13"
+  }
+ },
+ {
+  "id": "1521344",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 10744,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Segersällsvägen",
+   "streetNumber": "43"
+  }
+ },
+ {
+  "id": "1521387",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 50,
+  "rent": 10366,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Segersällsvägen",
+   "streetNumber": "45"
+  }
+ },
+ {
+  "id": "1521219",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 63,
+  "rent": 12100,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Ljungbergs gata",
+   "streetNumber": "46"
+  }
+ },
+ {
+  "id": "1520910",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 48,
+  "rent": 12306,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Saltsjö-boo",
+   "route": "Edövägen",
+   "streetNumber": "2B"
+  }
+ },
+ {
+  "id": "1521374",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 50,
+  "rent": 10366,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Segersällsvägen",
+   "streetNumber": "45"
+  }
+ },
+ {
+  "id": "1520437",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 12461,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Segersällsvägen",
+   "streetNumber": "19"
+  }
+ },
+ {
+  "id": "1520408",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 10505,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Kungsängen",
+   "route": "Pettersbergsvägen",
+   "streetNumber": "8"
+  }
+ },
+ {
+  "id": "1520398",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 43,
+  "rent": 10177,
+  "furnished": false,
+  "startDate": "2027-03-02T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Uttran",
+   "route": "Tant Gröns Väg",
+   "streetNumber": "7"
+  }
+ },
+ {
+  "id": "1520376",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 55,
+  "rent": 9549,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Vallentuna",
+   "route": "Smidesvägen",
+   "streetNumber": "4A"
+  }
+ },
+ {
+  "id": "1520326",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 49,
+  "rent": 10983,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Husarvägen",
+   "streetNumber": "36"
+  }
+ },
+ {
+  "id": "1519448",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 50,
+  "rent": 11389,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Segersällsvägen",
+   "streetNumber": "25"
+  }
+ },
+ {
+  "id": "1518361",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 48,
+  "rent": 12285,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Kungsängen",
+   "route": "Hjortronvägen",
+   "streetNumber": "24"
+  }
+ },
+ {
+  "id": "1518331",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 43,
+  "rent": 8950,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Södertälje ",
+   "route": "Björnövägen",
+   "streetNumber": "2"
+  }
+ },
+ {
+  "id": "1518276",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 10680,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Kungsängen",
+   "route": "Hjärtstensvägen",
+   "streetNumber": "7"
+  }
+ },
+ {
+  "id": "1518194",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 40,
+  "rent": 7802,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Vallentuna",
+   "route": "Smidesvägen",
+   "streetNumber": "4B"
+  }
+ },
+ {
+  "id": "1518186",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 58,
+  "rent": 11084,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Västerhaninge",
+   "route": "Ribby Allé",
+   "streetNumber": "101b"
+  }
+ },
+ {
+  "id": "1518157",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 56,
+  "rent": 10867,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Västerhaninge",
+   "route": "Ribby Allé",
+   "streetNumber": "67b"
+  }
+ },
+ {
+  "id": "1518179",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 46,
+  "rent": 12104,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Kungsängen",
+   "route": "Hjortronvägen",
+   "streetNumber": "24"
+  }
+ },
+ {
+  "id": "1517938",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 80,
+  "rent": 11213,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Backluravägen",
+   "streetNumber": "31 C"
+  }
+ },
+ {
+  "id": "1517787",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 62,
+  "rent": 8000,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Södertälje",
+   "route": "Edestavägen",
+   "streetNumber": "31"
+  }
+ },
+ {
+  "id": "1515112",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 10813,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Tullinge",
+   "route": "Hanvedens allé",
+   "streetNumber": "27"
+  }
+ },
+ {
+  "id": "1514839",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 49,
+  "rent": 10255,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Visthusgränd",
+   "streetNumber": "4"
+  }
+ },
+ {
+  "id": "1514732",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 52,
+  "rent": 11562,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Rustningsgränd",
+   "streetNumber": "2"
+  }
+ },
+ {
+  "id": "1514807",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 46,
+  "rent": 12208,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Barkarbyvägen",
+   "streetNumber": "114"
+  }
+ },
+ {
+  "id": "1514233",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 51,
+  "rent": 12054,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Märsta",
+   "route": "Trädgårdsmästeriets väg",
+   "streetNumber": "9A"
+  }
+ },
+ {
+  "id": "1514176",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 50,
+  "rent": 9882,
+  "furnished": false,
+  "startDate": "2027-01-04T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Haninge Stockholm",
+   "route": "Vallagränd",
+   "streetNumber": "13"
+  }
+ },
+ {
+  "id": "1513633",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 40,
+  "rent": 11008,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Tullinge",
+   "route": "Skrinnarstigen",
+   "streetNumber": "2B"
+  }
+ },
+ {
+  "id": "1513630",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 11097,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Tullinge",
+   "route": "Skrinnarstigen",
+   "streetNumber": "2B"
+  }
+ },
+ {
+  "id": "1513626",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 40,
+  "rent": 11075,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Tullinge",
+   "route": "Skrinnarstigen",
+   "streetNumber": "2B"
+  }
+ },
+ {
+  "id": "1513610",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 11097,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Tullinge",
+   "route": "Skrinnarstigen",
+   "streetNumber": "2A"
+  }
+ },
+ {
+  "id": "1513369",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 64,
+  "rent": 10303,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Trångsund",
+   "route": "Norströms väg",
+   "streetNumber": "5"
+  }
+ },
+ {
+  "id": "1513338",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 52,
+  "rent": 12940,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Vagnsgatan",
+   "streetNumber": "6"
+  }
+ },
+ {
+  "id": "1513235",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 48,
+  "rent": 12308,
+  "furnished": false,
+  "startDate": "2027-04-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Handen",
+   "route": "Ingrid horns väg",
+   "streetNumber": "25"
+  }
+ },
+ {
+  "id": "1513012",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 11663,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Farsta",
+   "route": "Perstorpsvägen",
+   "streetNumber": "199"
+  }
+ },
+ {
+  "id": "1511590",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 43,
+  "rent": 10177,
+  "furnished": false,
+  "startDate": "2027-03-02T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Uttran",
+   "route": "Tant Gröns Väg",
+   "streetNumber": "1"
+  }
+ },
+ {
+  "id": "1511588",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 11752,
+  "furnished": false,
+  "startDate": "2027-03-02T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Uttran",
+   "route": "Sandstuguvägen",
+   "streetNumber": "14"
+  }
+ },
+ {
+  "id": "1511088",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 59,
+  "rent": 9298,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Steninge slottsväg",
+   "streetNumber": "145A"
+  }
+ },
+ {
+  "id": "1511087",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 56,
+  "rent": 9016,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Steninge slottsväg",
+   "streetNumber": "145A"
+  }
+ },
+ {
+  "id": "1510046",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 48,
+  "rent": 12158,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Landåstråket",
+   "streetNumber": "3"
+  }
+ },
+ {
+  "id": "1509795",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 43,
+  "rent": 10291,
+  "furnished": false,
+  "startDate": "2027-03-02T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Uttran",
+   "route": "Tant Gröns Väg",
+   "streetNumber": "6"
+  }
+ },
+ {
+  "id": "1509794",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 58,
+  "rent": 12153,
+  "furnished": false,
+  "startDate": "2027-03-02T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Uttran",
+   "route": "Sandstuguvägen",
+   "streetNumber": "12B"
+  }
+ },
+ {
+  "id": "1509128",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 10649,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Industrivägen",
+   "streetNumber": "6 D"
+  }
+ },
+ {
+  "id": "1509019",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 63,
+  "rent": 9860,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Södertälje",
+   "route": "Köpmangatan",
+   "streetNumber": "3"
+  }
+ },
+ {
+  "id": "1508987",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 45,
+  "rent": 11271,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Malstensgränd",
+   "streetNumber": "1"
+  }
+ },
+ {
+  "id": "1508964",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 63,
+  "rent": 12085,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Venngarn",
+   "streetNumber": "302D"
+  }
+ },
+ {
+  "id": "1508482",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 42,
+  "rent": 11435,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Handen",
+   "route": "Nynäsvägen",
+   "streetNumber": "120"
+  }
+ },
+ {
+  "id": "1508361",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 70,
+  "rent": 11609,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Telivägen",
+   "streetNumber": "13"
+  }
+ },
+ {
+  "id": "1508198",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 80,
+  "rent": 10761,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Backluravägen",
+   "streetNumber": "29B"
+  }
+ },
+ {
+  "id": "1508154",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 50,
+  "rent": 10353,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Industrivägen",
+   "streetNumber": "6 F"
+  }
+ },
+ {
+  "id": "1508151",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 53,
+  "rent": 12423,
+  "furnished": false,
+  "startDate": "2027-02-05T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Norrtälje",
+   "route": "Planetvägen",
+   "streetNumber": "66C"
+  }
+ },
+ {
+  "id": "1506750",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 42,
+  "rent": 11421,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Handen",
+   "route": "Ingrid horns väg",
+   "streetNumber": "25"
+  }
+ },
+ {
+  "id": "1506497",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 71,
+  "rent": 10638,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Rimbo",
+   "route": "Ekebyholmshöjden",
+   "streetNumber": "13C"
+  }
+ },
+ {
+  "id": "1506000",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 43,
+  "rent": 10177,
+  "furnished": false,
+  "startDate": "2027-03-02T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Uttran",
+   "route": "Tant Gröns Väg",
+   "streetNumber": "6"
+  }
+ },
+ {
+  "id": "1505963",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 53,
+  "rent": 12830,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Stationsmästargatan",
+   "streetNumber": "12"
+  }
+ },
+ {
+  "id": "1505958",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 50,
+  "rent": 11934,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Stationsmästargatan",
+   "streetNumber": "12"
+  }
+ },
+ {
+  "id": "1506020",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 11932,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Kista",
+   "route": "Kistaängsgatan",
+   "streetNumber": "15"
+  }
+ },
+ {
+  "id": "1506004",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 50,
+  "rent": 11934,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Veddestastråket",
+   "streetNumber": "6"
+  }
+ },
+ {
+  "id": "1504819",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 69,
+  "rent": 10659,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Steninge Slottsväg",
+   "streetNumber": "149 A"
+  }
+ },
+ {
+  "id": "1503541",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 49,
+  "rent": 10206,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Segersällsvägen",
+   "streetNumber": "45"
+  }
+ },
+ {
+  "id": "1503503",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 10664,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Segersällsvägen",
+   "streetNumber": "45"
+  }
+ },
+ {
+  "id": "1503476",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 50,
+  "rent": 10366,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Segersällsvägen",
+   "streetNumber": "45"
+  }
+ },
+ {
+  "id": "1501808",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 84,
+  "rent": 12577,
+  "furnished": false,
+  "startDate": "2027-01-18T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Ljusterö",
+   "route": "Harald Linds Väg",
+   "streetNumber": "32"
+  }
+ },
+ {
+  "id": "1500976",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 50,
+  "rent": 10309,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Segersällsvägen",
+   "streetNumber": "45"
+  }
+ },
+ {
+  "id": "1500922",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 46,
+  "rent": 9910,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Höskullegränd",
+   "streetNumber": "4"
+  }
+ },
+ {
+  "id": "1500916",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 47,
+  "rent": 9732,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Visthusgränd",
+   "streetNumber": "4"
+  }
+ },
+ {
+  "id": "1500910",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 46,
+  "rent": 9910,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Höskullegränd",
+   "streetNumber": "4"
+  }
+ },
+ {
+  "id": "1500861",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 47,
+  "rent": 10140,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Visthusgränd",
+   "streetNumber": "4"
+  }
+ },
+ {
+  "id": "1501037",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 47,
+  "rent": 12830,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Diagonalgatan",
+   "streetNumber": "7"
+  }
+ },
+ {
+  "id": "1500395",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 52,
+  "rent": 12821,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Handen",
+   "route": "Nynäsvägen",
+   "streetNumber": "118"
+  }
+ },
+ {
+  "id": "1500299",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 60,
+  "rent": 10249,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Telivägen",
+   "streetNumber": "11"
+  }
+ },
+ {
+  "id": "1500391",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 40,
+  "rent": 11186,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Handen",
+   "route": "Ingrid horns väg",
+   "streetNumber": "25"
+  }
+ },
+ {
+  "id": "1499543",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 10750,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Herculesgatan",
+   "streetNumber": "23"
+  }
+ },
+ {
+  "id": "1499482",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 42,
+  "rent": 11412,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Riddarvägen",
+   "streetNumber": "5"
+  }
+ },
+ {
+  "id": "1499442",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 64,
+  "rent": 9700,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Södertälje",
+   "route": "Klockarvägen",
+   "streetNumber": "99"
+  }
+ },
+ {
+  "id": "1499245",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 11437,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Barkarbyvägen",
+   "streetNumber": "118"
+  }
+ },
+ {
+  "id": "1499175",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 42,
+  "rent": 11435,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Handen",
+   "route": "Nynäsvägen",
+   "streetNumber": "120"
+  }
+ },
+ {
+  "id": "1499170",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 46,
+  "rent": 11920,
+  "furnished": false,
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Handen",
+   "route": "Ingrid horns väg",
+   "streetNumber": "13"
+  }
+ },
+ {
+  "id": "1498560",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 50,
+  "rent": 11465,
+  "furnished": false,
+  "startDate": "2027-02-02T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Uttran",
+   "route": "Sandstuguvägen",
+   "streetNumber": "14"
+  }
+ },
+ {
+  "id": "1496163",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 55,
+  "rent": 11710,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Salem",
+   "route": "Prästbodavägen",
+   "streetNumber": "50"
+  }
+ },
+ {
+  "id": "1495668",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 52,
+  "rent": 12850,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Saltsjö-boo",
+   "route": "Edövägen",
+   "streetNumber": "2E"
+  }
+ },
+ {
+  "id": "1493802",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 48,
+  "rent": 10033,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Industrivägen",
+   "streetNumber": "6 F"
+  }
+ },
+ {
+  "id": "1492923",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 12939,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Enköpingsvägen",
+   "streetNumber": "23A"
+  }
+ },
+ {
+  "id": "1492895",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 84,
+  "rent": 12577,
+  "furnished": false,
+  "startDate": "2027-01-18T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Ljusterö",
+   "route": "Harald Linds Väg",
+   "streetNumber": "28"
+  }
+ },
+ {
+  "id": "1491253",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 46,
+  "rent": 11860,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Enköpingsvägen",
+   "streetNumber": "23A"
+  }
+ },
+ {
+  "id": "1491190",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 94,
+  "rent": 12694,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Utsiktsvägen",
+   "streetNumber": "8B"
+  }
+ },
+ {
+  "id": "1491186",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 82,
+  "rent": 12066,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Utsiktsvägen",
+   "streetNumber": "9B"
+  }
+ },
+ {
+  "id": "1491189",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 84,
+  "rent": 12976,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Utsiktsvägen",
+   "streetNumber": "8D"
+  }
+ },
+ {
+  "id": "1490137",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 48,
+  "rent": 12322,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Saltsjö-boo",
+   "route": "Kanholmsvägen",
+   "streetNumber": "42"
+  }
+ },
+ {
+  "id": "1489669",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 47,
+  "rent": 9988,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Industrivägen",
+   "streetNumber": "6 F"
+  }
+ },
+ {
+  "id": "1489448",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 47,
+  "rent": 12621,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Vallentuna",
+   "route": "Gärdesvägen",
+   "streetNumber": "8"
+  }
+ },
+ {
+  "id": "1488586",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 47,
+  "rent": 9795,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Höskullegränd",
+   "streetNumber": "2"
+  }
+ },
+ {
+  "id": "1488533",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 47,
+  "rent": 9680,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Ljungbergs gata",
+   "streetNumber": "46"
+  }
+ },
+ {
+  "id": "1487786",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 12342,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Lansengatan",
+   "streetNumber": "8B"
+  }
+ },
+ {
+  "id": "1487584",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 45,
+  "rent": 11405,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Malstensgränd",
+   "streetNumber": "1"
+  }
+ },
+ {
+  "id": "1487570",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 43,
+  "rent": 10868,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Handkvarnsgränd",
+   "streetNumber": "4"
+  }
+ },
+ {
+  "id": "1485688",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 10080,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Tullinge",
+   "route": "Skrinnarstigen",
+   "streetNumber": "2B"
+  }
+ },
+ {
+  "id": "1485665",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 40,
+  "rent": 9907,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Tullinge",
+   "route": "Skrinnarstigen",
+   "streetNumber": "2B"
+  }
+ },
+ {
+  "id": "1485627",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 52,
+  "rent": 12821,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Handen",
+   "route": "Nynäsvägen",
+   "streetNumber": "118"
+  }
+ },
+ {
+  "id": "1485584",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 40,
+  "rent": 9784,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Tullinge",
+   "route": "Skrinnarstigen",
+   "streetNumber": "2A"
+  }
+ },
+ {
+  "id": "1484663",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 47,
+  "rent": 9680,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Ljungbergs gata",
+   "streetNumber": "46"
+  }
+ },
+ {
+  "id": "1484310",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 40,
+  "rent": 10693,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Tullinge",
+   "route": "Hanvedens allé",
+   "streetNumber": "23"
+  }
+ },
+ {
+  "id": "1484289",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 10812,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Tullinge",
+   "route": "Hanvedens allé",
+   "streetNumber": "23"
+  }
+ },
+ {
+  "id": "1483802",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 50,
+  "rent": 11777,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Ciderfabrikens väg",
+   "streetNumber": "18"
+  }
+ },
+ {
+  "id": "1483710",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 48,
+  "rent": 10045,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Industrivägen",
+   "streetNumber": "6 D"
+  }
+ },
+ {
+  "id": "1483274",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 56,
+  "rent": 12562,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Ciderfabrikens väg",
+   "streetNumber": "17"
+  }
+ },
+ {
+  "id": "1482751",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 80,
+  "rent": 12932,
+  "furnished": false,
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Telivägen",
+   "streetNumber": "7"
+  }
+ },
+ {
+  "id": "1481279",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 11097,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Tullinge",
+   "route": "Skrinnarstigen",
+   "streetNumber": "2A"
+  }
+ },
+ {
+  "id": "1480594",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 68,
+  "rent": 8411,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Södertälje",
+   "route": "Barrtorpsvägen",
+   "streetNumber": "6"
+  }
+ },
+ {
+  "id": "1480272",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 42,
+  "rent": 11412,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Tornérvägen",
+   "streetNumber": "2"
+  }
+ },
+ {
+  "id": "1478496",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 42,
+  "rent": 11435,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Handen",
+   "route": "Nynäsvägen",
+   "streetNumber": "118"
+  }
+ },
+ {
+  "id": "1475528",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 10805,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Kungsängen",
+   "route": "Pettersbergsvägen",
+   "streetNumber": "10"
+  }
+ },
+ {
+  "id": "1473010",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 60,
+  "rent": 10249,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Telivägen",
+   "streetNumber": "11"
+  }
+ },
+ {
+  "id": "1467639",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 63,
+  "rent": 10329,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Telivägen",
+   "streetNumber": "13"
+  }
+ },
+ {
+  "id": "1466640",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 43,
+  "rent": 10734,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Handkvarnsgränd",
+   "streetNumber": "4"
+  }
+ },
+ {
+  "id": "1465612",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 12887,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Enköpingsvägen",
+   "streetNumber": "23A"
+  }
+ },
+ {
+  "id": "1465419",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 10813,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Tullinge",
+   "route": "Hanvedens allé",
+   "streetNumber": "25"
+  }
+ },
+ {
+  "id": "1464701",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 10750,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Herculesgatan",
+   "streetNumber": "23"
+  }
+ },
+ {
+  "id": "1463625",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 64,
+  "rent": 12000,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sigtuna",
+   "route": "Venngarn",
+   "streetNumber": "302D"
+  }
+ },
+ {
+  "id": "1460433",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 43,
+  "rent": 9666,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sollentuna",
+   "route": "Lomvägen",
+   "streetNumber": "23 F"
+  }
+ },
+ {
+  "id": "1253824",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 78,
+  "rent": 9588,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Norrtälje",
+   "route": "Kustvägen",
+   "streetNumber": "11C"
+  }
+ },
+ {
+  "id": "1458393",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 40,
+  "rent": 11452,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Kungsängen",
+   "route": "Dansbanevägen",
+   "streetNumber": "6"
+  }
+ },
+ {
+  "id": "1457864",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 44,
+  "rent": 12319,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Mäldgatan",
+   "streetNumber": "20"
+  }
+ },
+ {
+  "id": "1455660",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 79,
+  "rent": 11643,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Södertälje",
+   "route": "Hyggesvägen",
+   "streetNumber": "3"
+  }
+ },
+ {
+  "id": "1452608",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 40,
+  "rent": 11734,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Vallentuna",
+   "route": "Kristinebergsvägen",
+   "streetNumber": "9"
+  }
+ },
+ {
+  "id": "1438825",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 11587,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Kungsängen",
+   "route": "Dansbanevägen",
+   "streetNumber": "6"
+  }
+ },
+ {
+  "id": "1431346",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 62,
+  "rent": 12085,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Dragonvägen",
+   "streetNumber": "11"
+  }
+ },
+ {
+  "id": "1431100",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 10812,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Tullinge",
+   "route": "Hanvedens allé",
+   "streetNumber": "25"
+  }
+ },
+ {
+  "id": "1431220",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 40,
+  "rent": 11733,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Vallentuna",
+   "route": "Kristinebergsvägen",
+   "streetNumber": "9"
+  }
+ },
+ {
+  "id": "1431224",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 40,
+  "rent": 10693,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Tullinge",
+   "route": "Hanvedens allé",
+   "streetNumber": "25"
+  }
+ },
+ {
+  "id": "1429625",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 49,
+  "rent": 13054,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Vallentuna",
+   "route": "Kristinebergsvägen",
+   "streetNumber": "11"
+  }
+ },
+ {
+  "id": "1424881",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 53,
+  "rent": 9903,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Utsiktsvägen",
+   "streetNumber": "9B"
+  }
+ },
+ {
+  "id": "1424870",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 41,
+  "rent": 7770,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Utsiktsvägen",
+   "streetNumber": "8B"
+  }
+ },
+ {
+  "id": "1419053",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 59,
+  "rent": 6623,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Norrtälje",
+   "route": "Skärstavägen",
+   "streetNumber": "4c"
+  }
+ },
+ {
+  "id": "1412663",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 78,
+  "rent": 10542,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Norrtälje",
+   "route": "Kustvägen",
+   "streetNumber": "11A"
+  }
+ },
+ {
+  "id": "1403391",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 77,
+  "rent": 11793,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Södertälje",
+   "route": "Prästgårdsvägen",
+   "streetNumber": "13"
+  }
+ },
+ {
+  "id": "1403211",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 79,
+  "rent": 11644,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Södertälje",
+   "route": "Hyggesvägen",
+   "streetNumber": "14"
+  }
+ },
+ {
+  "id": "1403128",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 58,
+  "rent": 11084,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Västerhaninge",
+   "route": "Ribby Allé",
+   "streetNumber": "87b"
+  }
+ },
+ {
+  "id": "1400059",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 60,
+  "rent": 12195,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Dragonvägen",
+   "streetNumber": "19A"
+  }
+ },
+ {
+  "id": "1397488",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 47,
+  "rent": 12578,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Järfälla",
+   "route": "Diagonalgatan",
+   "streetNumber": "7"
+  }
+ },
+ {
+  "id": "1192458",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 65,
+  "rent": 10302,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Södertälje",
+   "route": "Prästgårdsvägen",
+   "streetNumber": "7"
+  }
+ },
+ {
+  "id": "1190629",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 44,
+  "rent": 8557,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Nynäshamn",
+   "route": "Utsiktsvägen",
+   "streetNumber": "8B"
+  }
+ },
+ {
+  "id": "1391784",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 49,
+  "rent": 12157,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Handen",
+   "route": "Nynäsvägen",
+   "streetNumber": "120"
+  }
+ },
+ {
+  "id": "1389393",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 52,
+  "rent": 12312,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Sundbyberg",
+   "route": "Kavallerivägen",
+   "streetNumber": "1H"
+  }
+ },
+ {
+  "id": "1388607",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 47,
+  "rent": 11846,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Handen",
+   "route": "Nynäsvägen",
+   "streetNumber": "118"
+  }
+ },
+ {
+  "id": "1363028",
+  "bedroomCount": null,
+  "roomCount": 4.0,
+  "squareMeters": 75,
+  "rent": 11664,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Södertälje",
+   "route": "Fornhöjdsvägen",
+   "streetNumber": "70"
+  }
+ },
+ {
+  "id": "1361463",
+  "bedroomCount": null,
+  "roomCount": 3.0,
+  "squareMeters": 55,
+  "rent": 12000,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "tyresö",
+   "route": "Klockvägen",
+   "streetNumber": "3"
+  }
+ },
+ {
+  "id": "1357272",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 64,
+  "rent": 12323,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Stockholm",
+   "route": "Dragonvägen",
+   "streetNumber": "15"
+  }
+ },
+ {
+  "id": "1343822",
+  "bedroomCount": null,
+  "roomCount": 2.0,
+  "squareMeters": 40,
+  "rent": 10626,
+  "furnished": false,
+  "startDate": null,
+  "endDate": null,
+  "tenantBaseFee": 0,
+  "location": {
+   "locality": "Tullinge",
+   "route": "Hanvedens allé",
+   "streetNumber": "27"
+  }
+ }
+]
